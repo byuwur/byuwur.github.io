@@ -931,7 +931,6 @@ $LANG = [
   "contact.mail.error" => "Ocurrió un error.<br>Disculpe las molestias, intente nuevamente.",
   // ===== METADATOS =====
   "meta.description" => "Team Lead y desarrollador Full-Stack en Colombia, creando software de producción con TypeScript, AWS, React, PHP/MySQL y Go.",
-  "meta.url" => "https://byuwur.co/es",
   "meta.locale" => "es_CO",
   "meta.keywords" => "Andrés Trujillo Mateus, byUwUr, Team Lead, Ingeniero de Software, Desarrollador Full-Stack, TypeScript, AWS, React, PHP, MySQL, Go, Productor Audiovisual",
   "seo.roles" => "Team Lead | Desarrollador Full-Stack | Productor Audiovisual",

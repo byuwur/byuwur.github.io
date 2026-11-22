@@ -27,45 +27,35 @@ require_once "{$TO_HOME}/spa.php/_common.php";
 if (isset($_GET["lang"])) $_GET["lang"] = $APP_LANG;
 require_once "{$TO_HOME}/_routes.php";
 require_once "{$TO_HOME}/spa.php/_router.php";
+require_once "{$TO_HOME}/_common.php";
 // Include auth management
 //require_once "{$TO_HOME}/spa.php/_auth.php";
 //require_once "{$TO_HOME}/_auth.php";
-// Include common functions and initializations that may require "/_routes.php"
-require_once "{$TO_HOME}/_common.php";
 // === PHP ===
 ?>
 
 <head>
   <meta charset="UTF-8" />
   <meta name="referrer" content="origin" />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://byuwur.co/img/logo.png" />
-  <meta property="og:image:alt" content="[Mateus] byUwUr" />
-  <meta property="og:url" content="https://byuwur.co<?= escape_html($uri) ?>" />
-  <meta property="og:site_name" content="[Mateus] byUwUr" />
-  <meta property="og:description" content="<?= escape_html($LANG["meta.description"]) ?>" />
-  <meta property="og:locale" content="<?= escape_html($LANG["meta.locale"]) ?>" />
+  <?= render_route_metadata($routes[$uri]["URI"] === ""
+    ? ["canonical" => "https://byuwur.co" . $uri]
+    : $routeMetadata, [
+    "title" => $LANG["title.default"],
+    "description" => $LANG["meta.description"],
+    "og:locale" => $LANG["meta.locale"],
+    "image" => "https://byuwur.co/img/logo.png",
+    "og:type" => "website",
+    "og:image:alt" => "[Mateus] byUwUr",
+    "og:site_name" => "[Mateus] byUwUr",
+    "twitter:card" => "summary",
+    "twitter:creator" => "@byUwUr",
+    "twitter:image:alt" => "[Mateus] byUwUr",
+    "robots" => "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  ]) ?>
   <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no" />
-  <meta name="description" content="<?= escape_html($LANG["meta.description"]) ?>" />
   <meta name="author" content="Andrés Trujillo Mateus" />
   <meta name="keywords" content="<?= escape_html($LANG["meta.keywords"]) ?>" />
   <meta name="copyright" content="[Mateus] byUwUr" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:creator" content="@byUwUr" />
-  <meta name="twitter:description" content="<?= escape_html($LANG["meta.description"]) ?>" />
-  <meta name="twitter:image" content="https://byuwur.co/img/logo.png" />
-  <meta name="twitter:image:alt" content="[Mateus] byUwUr" />
-  <link rel="canonical" href="https://byuwur.co<?= escape_html($uri) ?>" />
-  <script>
-    document.addEventListener("bySPA:load", ({
-      detail
-    }) => {
-      const url = "https://byuwur.co" + detail.path;
-      document.querySelector('link[rel="canonical"]').href = url;
-      document.querySelector('meta[property="og:url"]').content = url;
-    });
-  </script>
   <?php if (in_array($uri, ["/", "/en", "/es", "/ja"], true)): ?>
     <link rel="alternate" hreflang="es" href="https://byuwur.co/es" />
     <link rel="alternate" hreflang="en" href="https://byuwur.co/en" />

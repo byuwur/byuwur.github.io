@@ -6,20 +6,22 @@ require_once "{$TO_HOME}/_routes.php";
 require_once "{$TO_HOME}/_common.php";
 // === PHP ===
 
-// ===== LOCALIZED MARKDOWN SOURCE =====
+// ===== POLICY SOURCE =====
 $notice = $_GET["notice"] ?? "privacy";
-if (!in_array($notice, $policyNotices, true)) $notice = "privacy";
-$policyPath = array_search($notice, $policyNotices, true);
-$projectSuffix = strstr(substr($policyPath, 1), "/") ?: "";
-$hasAnalyticsSettings = $projectSuffix !== "/files.host";
-$sourceRoute = $policySourceRoutes[$notice][$APP_LANG];
+if (!is_string($notice) || !isset($routes["/legal/{$notice}/{$APP_LANG}"]["FILE"])) $notice = "privacy";
+$sourceRoute = "/legal/{$notice}/{$APP_LANG}";
 $sourceFile = $TO_HOME . $routes[$sourceRoute]["FILE"];
 $markdown = is_readable($sourceFile) ? file_get_contents($sourceFile) : false;
 if ($markdown === false) {
   http_response_code(500);
   $markdown = $LANG["policy.unavailable"];
 }
-$title = ltrim(strtok($markdown, "\r\n"), "# ");
+$policyTitle = ltrim(strtok($markdown, "\r\n"), "# ");
+
+// ===== POLICY LINKS =====
+$policyPath = array_search($notice, $policyNotices, true);
+$projectSuffix = strstr(substr($policyPath, 1), "/") ?: "";
+$hasAnalyticsSettings = $projectSuffix !== "/files.host";
 $languages = [
   "es" => ["language.spanish", "co.svg"],
   "en" => ["language.english", "gb.svg"],
@@ -46,7 +48,7 @@ $languages = [
 <section class="policy-page min-vh-100 bg-body text-body border-top border-3 border-danger" lang="<?= escape_html($APP_LANG) ?>" data-bs-theme="<?= escape_html($APP_THEME) ?>">
   <header class="bg-body-tertiary border-bottom">
     <div class="container col-lg-10 col-xl-9 col-xxl-8 d-flex flex-wrap align-items-center justify-content-between gap-2 py-3">
-      <strong><?= escape_html($title) ?></strong>
+      <strong><?= escape_html($policyTitle) ?></strong>
       <nav class="d-flex align-items-center gap-1 mw-100 overflow-x-auto text-nowrap small">
         <?php if ($hasAnalyticsSettings): ?>
           <a id="settings-link" class="link-body-emphasis text-decoration-underline link-offset-2" href="#privacy-controls" hidden><?= escape_html($LANG["policy.settings"]) ?></a>
@@ -79,15 +81,6 @@ $languages = [
 </section>
 <script>
   (() => {
-    document.title = <?= js_encode($title) ?>;
-    const canonical = document.querySelector('link[rel="canonical"]');
-    canonical.href = <?= js_encode("https://byuwur.co" . $policyPath) ?>;
-    document.addEventListener("bySPA:before-unload", () => {
-      canonical.href = <?= js_encode($LANG["meta.url"]) ?>;
-    }, {
-      once: true
-    });
-
     const article = document.getElementById("policy-document");
     window.byMDviewer?.(article, article.querySelector("pre").textContent, {
       theme: "light",

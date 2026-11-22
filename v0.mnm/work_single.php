@@ -13,27 +13,10 @@ require_once "{$TO_HOME}/_routes.php";
 require_once "{$TO_HOME}/_common.php";
 // === PHP ===
 
-// ===== SELECTED WORK AND TRANSLATIONS =====
-$LANG = [];
-$work_id = filter_var($_GET["work"] ?? 0, FILTER_VALIDATE_INT);
-if ($work_id === false)
-  $work_id = 0;
-if (file_exists("{$TO_HOME}/v0.mnm/lang/{$APP_LANG}.php")) {
-  require_once "{$TO_HOME}/v0.mnm/lang/{$APP_LANG}.php";
-  require_once "{$TO_HOME}/v0.mnm/lang/{$APP_LANG}_work-{$work_id}.php";
-}
-// Language fallbacks if lang is supported but file doesn't exist
-$preferred_lang = substr($_SERVER["HTTP_ACCEPT_LANGUAGE"] ?? "es", 0, 2);
-if (!$LANG && file_exists("{$TO_HOME}/v0.mnm/lang/{$preferred_lang}.php")) {
-  require_once "{$TO_HOME}/v0.mnm/lang/{$preferred_lang}.php";
-  require_once "{$TO_HOME}/v0.mnm/lang/{$preferred_lang}_work-{$work_id}.php";
-}
-if (!$LANG && file_exists("{$TO_HOME}/v0.mnm/lang/en.php")) {
-  require_once "{$TO_HOME}/v0.mnm/lang/en.php";
-  require_once "{$TO_HOME}/v0.mnm/lang/en_work-{$work_id}.php";
-}
-// ---
 require_once "{$TO_HOME}/v0.mnm/common.head.php";
+$work_id = filter_var($_GET["work"] ?? 0, FILTER_VALIDATE_INT);
+if ($work_id === false || !is_file("{$TO_HOME}/v0.mnm/lang/{$mnmLanguage}_work-{$work_id}.php")) $work_id = 0;
+require "{$TO_HOME}/v0.mnm/lang/{$mnmLanguage}_work-{$work_id}.php";
 ?>
 <div id="mnm-main">
   <div class="mnm-work">
@@ -78,7 +61,6 @@ require_once "{$TO_HOME}/v0.mnm/common.head.php";
   <?php require_once "{$TO_HOME}/v0.mnm/common.foot.php"; ?>
   <script>
     $(() => {
-      document.title = <?= js_encode("{$_wtitle} | MNM.team();") ?>;
       $("#li_work").addClass("mnm-active");
     });
   </script>

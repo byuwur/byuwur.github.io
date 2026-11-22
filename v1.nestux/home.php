@@ -168,7 +168,6 @@ if (!$LANG && file_exists("{$TO_HOME}/v1.nestux/lang.en.php"))
 <script>
   "use strict";
   $(() => {
-    document.title = "Nestux Portela";
     byCommon.init();
     if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/nestux-favicon.png" ?>");
     if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/nestux-favicon.png" ?>");

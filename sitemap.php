@@ -63,7 +63,6 @@ $languages = [
 </section>
 <script>
   (() => {
-    document.title = <?= js_encode($LANG["sitemap.title"]) ?>;
     const article = document.getElementById("sitemap-document");
     <?php if ($sitemap !== false): ?>
       const viewer = window.byXMLviewer?.(article, article.querySelector("pre").textContent, {

@@ -199,7 +199,6 @@ foreach ($LANG["skills.sections"] as $skillSection)
 <script>
   "use strict";
   $(() => {
-    document.title = <?= js_encode($LANG["title.default"]) ?>;
     byCommon.init();
     if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");
     if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");

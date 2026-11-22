@@ -161,7 +161,6 @@ if (!$LANG && file_exists("{$TO_HOME}/v1.marco/lang.en.php"))
 <script>
   "use strict";
   $(() => {
-    document.title = "Marco Cortés";
     byCommon.init();
     if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/marco-favicon.png" ?>");
     if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/marco-favicon.png" ?>");

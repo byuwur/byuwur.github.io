@@ -931,7 +931,6 @@ $LANG = [
   "contact.mail.error" => "送信中にエラーが発生しました。<br>お手数ですが、もう一度お試しください。",
   // ===== メタデータ =====
   "meta.description" => "コロンビアを拠点に、TypeScript、AWS、React、PHP/MySQL、Goで本番ソフトウェアを構築するチームリード兼フルスタックエンジニアです。",
-  "meta.url" => "https://byuwur.co/ja",
   "meta.locale" => "ja_JP",
   "meta.keywords" => "Andrés Trujillo Mateus, byUwUr, チームリード, ソフトウェアエンジニア, フルスタックエンジニア, TypeScript, AWS, React, PHP, MySQL, Go, 映像プロデューサー",
   "seo.roles" => "チームリード｜フルスタックエンジニア｜映像プロデューサー",
