@@ -15,9 +15,11 @@ $LANG = [
   "route.cookies" => "/{$ROUTE_COOKIES}",
   // ===== ページ構造 =====
   "title.default" => "Andrés Trujillo [Mateus] @byUwUr = 私は役に立つものを作る",
-  "loader.loading" => "<b>標準ビューを読み込み中...</b><br>読み込みが終わらない場合は <a href='/{$ROUTE_V1}' style='color:#0ae;'>基本ビューへ移動</a>",
+  "loader.loading" => /* HTML */ <<<HTML
+  <b>標準ビューを読み込み中...</b><br>読み込みが終わらない場合は <a href="/{$ROUTE_V1}" style="color:#0ae;">基本ビューへ移動</a>
+  HTML,
   // ===== プロフィールとヒーロー =====
-  "profile.name_top" => "Andrés Trujillo <span class='text-primary'>Mateus</span>",
+  "profile.name_top" => /* HTML */ 'Andrés Trujillo <span class="text-primary">Mateus</span>',
   "profile.full_name" => "@byUwUr",
   "hero.im" => "私は",
   "hero.and_i" => "役立つものを作ります",
@@ -46,20 +48,24 @@ $LANG = [
   "footer.html" =>
   "&copy;" .
     date("Y") .
-    /* HTML */ " Andrés Trujillo [Mateus] byUwUr<br>
-    <!-- <a href='/{$ROUTE_V1}'>基本HTMLを読み込む</a> | -->
-    <a href='/privacy'>プライバシー</a> · <a href='/cookies'>Cookie</a> | <a href='/sitemap'>サイトマップ</a>
-    <br><i class='fas fa-heart'></i> で制作 <a href='https://byuwur.co' target='_blank'>[Mateus] byUwUr</a>",
+    /* HTML */ <<<HTML
+     Andrés Trujillo [Mateus] byUwUr<br>
+        <!-- <a href="/{$ROUTE_V1}">基本HTMLを読み込む</a> | -->
+        <a href="/privacy">プライバシー</a> · <a href="/cookies">Cookie</a> | <a href="/sitemap">サイトマップ</a>
+        <br><i class="fas fa-heart"></i> で制作 <a href="https://byuwur.co" target="_blank">[Mateus] byUwUr</a>
+    HTML,
   "action.back" => "戻る",
   "action.ok" => "了解",
   "action.close" => "閉じる",
   // ===== 自己紹介とSNS =====
   "about.description" =>
-  /* HTML */ "現在、<a href='https://vehikl.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/vehikl.png'/>Vehikl </a>にてチームリードとして勤務しています。<br>
-    2018年からWebおよびモバイルソリューションの開発・デプロイ・運用サポートに携わってきた、バイリンガルのシステムエンジニアです。2014年からは映像制作の経験も積んできました。<br>
-    シンプルであること自体が十分に難しい。複雑なワークフローをより扱いやすくする、堅牢で信頼性の高いツールを作ることを大切にしています。役に立つものを作ります。<br>
-    フルスタック開発、クライアント向け導入支援、本番環境のサポート、技術デリバリーまで幅広く経験しており、React、React Native、PHP、MySQL、AWSを実務で扱ってきました。<br>
-    目的とインパクトを重視したソフトウェア開発に取り組んでおり、映像制作やライブ配信の経験も活かしています。",
+  /* HTML */ <<<HTML
+  現在、<a href="https://vehikl.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/vehikl.png"/>Vehikl </a>にてチームリードとして勤務しています。<br>
+      2018年からWebおよびモバイルソリューションの開発・デプロイ・運用サポートに携わってきた、バイリンガルのシステムエンジニアです。2014年からは映像制作の経験も積んできました。<br>
+      シンプルであること自体が十分に難しい。複雑なワークフローをより扱いやすくする、堅牢で信頼性の高いツールを作ることを大切にしています。役に立つものを作ります。<br>
+      フルスタック開発、クライアント向け導入支援、本番環境のサポート、技術デリバリーまで幅広く経験しており、React、React Native、PHP、MySQL、AWSを実務で扱ってきました。<br>
+      目的とインパクトを重視したソフトウェア開発に取り組んでおり、映像制作やライブ配信の経験も活かしています。
+  HTML,
   "social.linkedin.url" => "https://linkedin.com/in/atrujillomateus",
   "social.github.url" => "https://github.com/byuwur",
   "social.youtube.url" => "https://youtube.com/byuwur",
@@ -854,37 +860,45 @@ $LANG = [
   "experience.items" => [
     [
       "pos" => "チームリード / ソフトウェア開発者",
-      "ent" => "<a href='https://vehikl.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/vehikl.png'/>Vehikl</a>（<a href='https://magnet360.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/magnet360.png'/>Magnet360</a> 経由）",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://vehikl.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/vehikl.png"/>Vehikl</a>（<a href="https://magnet360.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/magnet360.png"/>Magnet360</a> 経由）
+      HTML,
       "desc" => "ソフトウェア開発者からチームリードへ昇進し、3名の開発者を率いながら、要件定義・ソリューション設計からQA、リリース、本番環境サポートまで、クライアント向けデリバリーを一貫して担当。あわせて、AWS上のTypeScriptサーバーレスシステムの開発・最適化を行い、開発スピード、コード品質、継続的なシステム改善のバランスを図っています。",
       "time" => "2023年10月 - 現在",
     ],
     [
       "pos" => "WEB開発：成績管理プラットフォーム",
-      "ent" => "<i class='fas fa-building'></i><a href='https://semillasdealegriaespinal.com/' target='_blank'>Semillas de Alegría Espinal</a>",
+      "ent" => /* HTML */ '<i class="fas fa-building"></i><a href="https://semillasdealegriaespinal.com/" target="_blank">Semillas de Alegría Espinal</a>',
       "desc" => "年間約400名の生徒を対象に、レポート作成や管理業務を自動化するPHP製の成績管理プラットフォームを開発し、現在も保守・運用しています。",
       "time" => "2019年 - 現在",
     ],
     [
       "pos" => "ソフトウェア開発アナリスト - ハイブリッドモバイル",
-      "ent" => "<a href='https://iuvity.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/iuvity.png'/>Iuvity</a>（<a href='https://nxs.com.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/nexos.png'/>Nexos</a> 経由）",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://iuvity.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/iuvity.png"/>Iuvity</a>（<a href="https://nxs.com.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/nexos.png"/>Nexos</a> 経由）
+      HTML,
       "desc" => "独自のローコードツールを使用し、銀行クライアント向けの主要なフロントエンド機能および本番環境での不具合修正を担当。変化の多い環境において、取引内容の分かりやすさ、ユーザビリティ、信頼性の向上に貢献しました。",
       "time" => "2022年8月 - 2024年2月",
     ],
     [
       "pos" => "バックエンドWeb開発者",
-      "ent" => "<a href='https://orbitinvestments.com/' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/orbit_investments.png'/>Orbit Investments</a>（<a href='https://rivka.io' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/rivka.png'/>Rivka</a> 経由）",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://orbitinvestments.com/" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/orbit_investments.png"/>Orbit Investments</a>（<a href="https://rivka.io" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/rivka.png"/>Rivka</a> 経由）
+      HTML,
       "desc" => "半径、ポリゴン、ZIPコード、郡による検索に対応した地理空間不動産検索システムを開発。また、PHP/MySQLプラットフォームの機能追加、トラブルシューティング、緊急修正を通じて、既存システムの拡張および運用支援を行いました。",
       "time" => "2022年8月 - 2023年6月",
     ],
     [
       "pos" => "映像プロデューサー - 広報・コミュニケーション",
-      "ent" => "<a href='https://uniespinal.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/uniespinal.png'/>UniEspinal</a>（旧 ITFIP）",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://uniespinal.edu.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/uniespinal.png"/>UniEspinal</a>（旧 ITFIP）
+      HTML,
       "desc" => "4万人以上の大学コミュニティを対象に、映像撮影、写真撮影、編集、ライブ制作を含む100本以上の動画、配信、キャンペーンの制作・運営を担当しました。",
       "time" => "2021年3月 - 2022年6月",
     ],
     [
       "pos" => "映像プロデューサー / ストリーミングマスター",
-      "ent" => "<i class='fas fa-building'></i><a href='javascript:;'>Producciones C&N</a>",
+      "ent" => /* HTML */ '<i class="fas fa-building"></i><a href="javascript:;">Producciones C&N</a>',
       "desc" => "エンターテインメント、企業イベント、ストリーミング案件において、ライブおよび収録映像の制作、編集、オペレーションを担当しました。",
       "time" => "2020年7月 - 2020年12月",
     ],
@@ -892,26 +906,30 @@ $LANG = [
   // ===== 学歴 =====
   "education.items" => [
     [
-      "inst" => "<a href='https://uniespinal.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/uniespinal.png'/>UniEspinal</a>（旧 ITFIP）",
-      "prof" => "GPA: 4.1<small>/5.0</small> | 資格登録番号: 161122-0596750 TLM",
+      "inst" => /* HTML */ <<<HTML
+      <a href="https://uniespinal.edu.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/uniespinal.png"/>UniEspinal</a>（旧 ITFIP）
+      HTML,
+      "prof" => /* HTML */ 'GPA: 4.1<small>/5.0</small> | 資格登録番号: 161122-0596750 TLM',
       "prog" => "システム工学",
-      "year" => "<small>卒業：</small>2021年3月",
+      "year" => /* HTML */ '<small>卒業：</small>2021年3月',
     ],
     [
-      "inst" => "<a href='https://platzi.com/p/atrujillomateus/' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/platzi.png'/>Platzi</a>",
-      "prof" => "<a href='https://platzi.com/p/atrujillomateus/' target='_blank'>platzi.com/p/atrujillomateus/</a>",
+      "inst" => /* HTML */ <<<HTML
+      <a href="https://platzi.com/p/atrujillomateus/" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/platzi.png"/>Platzi</a>
+      HTML,
+      "prof" => /* HTML */ '<a href="https://platzi.com/p/atrujillomateus/" target="_blank">platzi.com/p/atrujillomateus/</a>',
       "prog" => "テクノロジーおよび専門分野における認定コース 540時間",
       "year" => "2021年 - 現在",
     ],
     /* [
-      "inst" => "<a href='https://profile.edx.org/u/atrujillomateus' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/edx.png'/>EDX</a>",
-      "prof" => "<a href='https://profile.edx.org/u/atrujillomateus' target='_blank'>profile.edx.org/u/atrujillomateus</a>",
+      "inst" => "<a href=\"https://profile.edx.org/u/atrujillomateus\" target=\"_blank\"><img class=\"inline-logo\" src=\"{$HOME_PATH}/img/icons/edx.png\"/>EDX</a>",
+      "prof" => "<a href=\"https://profile.edx.org/u/atrujillomateus\" target=\"_blank\">profile.edx.org/u/atrujillomateus</a>",
       "prog" => "認定オンラインコース 60時間",
       "year" => "2021年 - 現在",
     ], */
     /* [
-      "inst" => "<a href='https://sena.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/sena.png'/>SENA</a>",
-      "prof" => "<a href='https://oferta.senasofiaplus.edu.co/sofia-oferta/' target='_blank'>oferta.senasofiaplus.edu.co/sofia-oferta/</a>",
+      "inst" => "<a href=\"https://sena.edu.co\" target=\"_blank\"><img class=\"inline-logo\" src=\"{$HOME_PATH}/img/icons/sena.png\"/>SENA</a>",
+      "prof" => "<a href=\"https://oferta.senasofiaplus.edu.co/sofia-oferta/\" target=\"_blank\">oferta.senasofiaplus.edu.co/sofia-oferta/</a>",
       "prog" => "補完的な技術研修 240時間",
       "year" => "2017年 - 現在",
     ], */
@@ -927,8 +945,8 @@ $LANG = [
   "contact.form.message" => "メッセージ",
   "contact.form.send" => "話しましょう",
   "contact.mail" => "mateus@byuwur.co",
-  "contact.mail.thanks" => "メッセージを送信しました。<br>近日中にご連絡します。",
-  "contact.mail.error" => "送信中にエラーが発生しました。<br>お手数ですが、もう一度お試しください。",
+  "contact.mail.thanks" => /* HTML */ 'メッセージを送信しました。<br>近日中にご連絡します。',
+  "contact.mail.error" => /* HTML */ '送信中にエラーが発生しました。<br>お手数ですが、もう一度お試しください。',
   // ===== メタデータ =====
   "meta.description" => "コロンビアを拠点に、TypeScript、AWS、React、PHP/MySQL、Goで本番ソフトウェアを構築するチームリード兼フルスタックエンジニアです。",
   "meta.locale" => "ja_JP",

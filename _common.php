@@ -24,11 +24,15 @@ function render_skill_icon(array $skill): string
 {
   if (!empty($skill["img"])) {
     $src = escape_html($skill["img"]);
-    return "<img class='inline-logo' src='{$src}' alt='' aria-hidden='true' />";
+    return /* HTML */ <<<HTML
+    <img class="inline-logo" src="{$src}" alt="" aria-hidden="true" />
+    HTML;
   }
 
   $class = escape_html($skill["icon"]);
-  return "<i class='{$class}' aria-hidden='true'></i>";
+  return /* HTML */ <<<HTML
+  <i class="{$class}" aria-hidden="true"></i>
+  HTML;
 }
 
 /**

@@ -15,9 +15,11 @@ $LANG = [
   "route.cookies" => "/{$ROUTE_COOKIES}",
   // ===== PAGE SHELL =====
   "title.default" => "Andrés Trujillo [Mateus] @byUwUr = I create useful things",
-  "loader.loading" => "<b>Loading standard view...</b><br>Still loading? <a href='/{$ROUTE_V1}' style='color:#0ae;'>Go to basic view</a>",
+  "loader.loading" => /* HTML */ <<<HTML
+  <b>Loading standard view...</b><br>Still loading? <a href="/{$ROUTE_V1}" style="color:#0ae;">Go to basic view</a>
+  HTML,
   // ===== PROFILE AND HERO =====
-  "profile.name_top" => "Andrés Trujillo <span class='text-primary'>Mateus</span>",
+  "profile.name_top" => /* HTML */ 'Andrés Trujillo <span class="text-primary">Mateus</span>',
   "profile.full_name" => "@byUwUr",
   "hero.im" => "I'm",
   "hero.and_i" => "I create useful things",
@@ -46,20 +48,24 @@ $LANG = [
   "footer.html" =>
   "&copy;" .
     date("Y") .
-    /* HTML */ " Andrés Trujillo [Mateus] byUwUr<br>
-    <!-- <a href='/{$ROUTE_V1}'>load basic HTML</a> | -->
-    <a href='/privacy'>Privacy</a> · <a href='/cookies'>Cookies</a> | <a href='/sitemap'>Sitemap</a>
-    <br>Made with <i class='fas fa-heart'></i> by <a href='https://byuwur.co' target='_blank'>[Mateus] byUwUr</a>",
+    /* HTML */ <<<HTML
+     Andrés Trujillo [Mateus] byUwUr<br>
+        <!-- <a href="/{$ROUTE_V1}">load basic HTML</a> | -->
+        <a href="/privacy">Privacy</a> · <a href="/cookies">Cookies</a> | <a href="/sitemap">Sitemap</a>
+        <br>Made with <i class="fas fa-heart"></i> by <a href="https://byuwur.co" target="_blank">[Mateus] byUwUr</a>
+    HTML,
   "action.back" => "Go back",
   "action.ok" => "Understood",
   "action.close" => "Close",
   // ===== ABOUT AND SOCIAL LINKS =====
   "about.description" =>
-  /* HTML */ "Currently working as Team Lead at <a href='https://vehikl.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/vehikl.png'/>Vehikl</a>.<br>
-    Bilingual Systems Engineer with professional experience developing, deploying and supporting web and mobile solutions since 2018, complemented by audiovisual production experience since 2014.<br>
-    Simple is complicated enough: I build strong and reliable tools that make complex workflows easier to operate. I create useful things.<br>
-    Experienced across full-stack development, client implementation, production support and technical delivery, with hands-on work in React, React Native, PHP, MySQL and AWS.<br>
-    I build software with purpose and impact, backed by additional experience in audiovisual production and live broadcasting.",
+  /* HTML */ <<<HTML
+  Currently working as Team Lead at <a href="https://vehikl.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/vehikl.png"/>Vehikl</a>.<br>
+      Bilingual Systems Engineer with professional experience developing, deploying and supporting web and mobile solutions since 2018, complemented by audiovisual production experience since 2014.<br>
+      Simple is complicated enough: I build strong and reliable tools that make complex workflows easier to operate. I create useful things.<br>
+      Experienced across full-stack development, client implementation, production support and technical delivery, with hands-on work in React, React Native, PHP, MySQL and AWS.<br>
+      I build software with purpose and impact, backed by additional experience in audiovisual production and live broadcasting.
+  HTML,
   "social.linkedin.url" => "https://linkedin.com/in/atrujillomateus",
   "social.github.url" => "https://github.com/byuwur",
   "social.youtube.url" => "https://youtube.com/byuwur",
@@ -854,37 +860,45 @@ $LANG = [
   "experience.items" => [
     [
       "pos" => "TEAM LEAD / SOFTWARE DEVELOPER",
-      "ent" => "<a href='https://vehikl.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/vehikl.png'/>Vehikl</a> (via <a href='https://magnet360.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/magnet360.png'/>Magnet360</a>)",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://vehikl.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/vehikl.png"/>Vehikl</a> (via <a href="https://magnet360.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/magnet360.png"/>Magnet360</a>)
+      HTML,
       "desc" => "Promoted from Software Developer to Team Lead, leading 3 developers and owning client delivery end to end: from requirements and solution design to QA, releases and production support; while developing and optimizing a TypeScript serverless system on AWS, balancing delivery speed, code quality and continuous system improvement.",
       "time" => "October 2023 - Present",
     ],
     [
       "pos" => "WEB DEVELOPMENT: GRADING PLATFORM",
-      "ent" => "<i class='fas fa-building'></i><a href='https://semillasdealegriaespinal.com/' target='_blank'>Semillas de Alegría Espinal</a>",
+      "ent" => /* HTML */ '<i class="fas fa-building"></i><a href="https://semillasdealegriaespinal.com/" target="_blank">Semillas de Alegría Espinal</a>',
       "desc" => "Built and maintain a PHP grading platform that automates reports and administration for ~400 students annually.",
       "time" => "2019 - Present",
     ],
     [
       "pos" => "SOFTWARE DEVELOPMENT ANALYST - HYBRID MOBILE",
-      "ent" => "<a href='https://iuvity.com' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/iuvity.png'/>Iuvity</a> (via <a href='https://nxs.com.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/nexos.png'/>Nexos</a>)",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://iuvity.com" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/iuvity.png"/>Iuvity</a> (via <a href="https://nxs.com.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/nexos.png"/>Nexos</a>)
+      HTML,
       "desc" => "Delivered core frontend features and production fixes for a banking client using proprietary low-code tooling, improving transaction clarity, usability and reliability in a high-change environment.",
       "time" => "August 2022 - February 2024",
     ],
     [
       "pos" => "BACKEND WEB DEVELOPER",
-      "ent" => "<a href='https://orbitinvestments.com/' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/orbit_investments.png'/>Orbit Investments</a> (via <a href='https://rivka.io' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/rivka.png'/>Rivka</a>)",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://orbitinvestments.com/" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/orbit_investments.png"/>Orbit Investments</a> (via <a href="https://rivka.io" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/rivka.png"/>Rivka</a>)
+      HTML,
       "desc" => "Built a geospatial property-search system supporting radius, polygon, ZIP-code and county searches while extending and supporting the PHP/MySQL platform through features, troubleshooting and hotfixes.",
       "time" => "August 2022 - June 2023",
     ],
     [
       "pos" => "AUDIOVISUAL PRODUCER - INSTITUTIONAL COMMUNICATIONS",
-      "ent" => "<a href='https://uniespinal.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/uniespinal.png'/>UniEspinal</a>, formerly ITFIP",
+      "ent" => /* HTML */ <<<HTML
+      <a href="https://uniespinal.edu.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/uniespinal.png"/>UniEspinal</a>, formerly ITFIP
+      HTML,
       "desc" => "Produced and operated 100+ videos, broadcasts and campaigns across videography, photography, editing and live production for a university community of 40,000+ people.",
       "time" => "March 2021 - June 2022",
     ],
     [
       "pos" => "VIDEO PRODUCER AND STREAMING MASTER",
-      "ent" => "<i class='fas fa-building'></i><a href='javascript:;' >Producciones C&N</a>",
+      "ent" => /* HTML */ '<i class="fas fa-building"></i><a href="javascript:;" >Producciones C&N</a>',
       "desc" => "Produced, edited and operated live and recorded video productions across entertainment, corporate events and streaming workflows.",
       "time" => "July 2020 - December 2020",
     ],
@@ -892,26 +906,30 @@ $LANG = [
   // ===== EDUCATION =====
   "education.items" => [
     [
-      "inst" => "<a href='https://uniespinal.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/uniespinal.png'/>UniEspinal</a>, formerly ITFIP",
-      "prof" => "GPA: 4.1<small>/5.0</small> | Credential: 161122-0596750 TLM",
+      "inst" => /* HTML */ <<<HTML
+      <a href="https://uniespinal.edu.co" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/uniespinal.png"/>UniEspinal</a>, formerly ITFIP
+      HTML,
+      "prof" => /* HTML */ 'GPA: 4.1<small>/5.0</small> | Credential: 161122-0596750 TLM',
       "prog" => "Systems Engineering",
-      "year" => "<small>Graduated,</small> March 2021",
+      "year" => /* HTML */ '<small>Graduated,</small> March 2021',
     ],
     [
-      "inst" => "<a href='https://platzi.com/p/atrujillomateus/' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/platzi.png'/>Platzi</a>",
-      "prof" => "<a href='https://platzi.com/p/atrujillomateus/' target='_blank'>platzi.com/p/atrujillomateus/</a>",
+      "inst" => /* HTML */ <<<HTML
+      <a href="https://platzi.com/p/atrujillomateus/" target="_blank"><img class="inline-logo" src="{$HOME_PATH}/img/icons/platzi.png"/>Platzi</a>
+      HTML,
+      "prof" => /* HTML */ '<a href="https://platzi.com/p/atrujillomateus/" target="_blank">platzi.com/p/atrujillomateus/</a>',
       "prog" => "540 hours of certified technology and professional coursework",
       "year" => "since 2021",
     ],
     /* [
-      "inst" => "<a href='https://profile.edx.org/u/atrujillomateus' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/edx.png'/>EDX</a>",
-      "prof" => "<a href='https://profile.edx.org/u/atrujillomateus' target='_blank'>profile.edx.org/u/atrujillomateus</a>",
+      "inst" => "<a href=\"https://profile.edx.org/u/atrujillomateus\" target=\"_blank\"><img class=\"inline-logo\" src=\"{$HOME_PATH}/img/icons/edx.png\"/>EDX</a>",
+      "prof" => "<a href=\"https://profile.edx.org/u/atrujillomateus\" target=\"_blank\">profile.edx.org/u/atrujillomateus</a>",
       "prog" => "60 hours of certified online coursework",
       "year" => "since 2021",
     ], */
     /* [
-      "inst" => "<a href='https://sena.edu.co' target='_blank'><img class='inline-logo' src='{$HOME_PATH}/img/icons/sena.png'/>SENA</a>",
-      "prof" => "<a href='https://oferta.senasofiaplus.edu.co/sofia-oferta/' target='_blank'>oferta.senasofiaplus.edu.co/sofia-oferta/</a>",
+      "inst" => "<a href=\"https://sena.edu.co\" target=\"_blank\"><img class=\"inline-logo\" src=\"{$HOME_PATH}/img/icons/sena.png\"/>SENA</a>",
+      "prof" => "<a href=\"https://oferta.senasofiaplus.edu.co/sofia-oferta/\" target=\"_blank\">oferta.senasofiaplus.edu.co/sofia-oferta/</a>",
       "prog" => "240 hours of complementary technical coursework",
       "year" => "since 2017",
     ], */
@@ -927,8 +945,8 @@ $LANG = [
   "contact.form.message" => "Message",
   "contact.form.send" => "LET'S TALK",
   "contact.mail" => "mateus@byuwur.co",
-  "contact.mail.thanks" => "Your message has been successfully sent.<br>We will contact you soon!",
-  "contact.mail.error" => "There was an error sending the message.<br>Sorry for the inconvenience, please try again.",
+  "contact.mail.thanks" => /* HTML */ 'Your message has been successfully sent.<br>We will contact you soon!',
+  "contact.mail.error" => /* HTML */ 'There was an error sending the message.<br>Sorry for the inconvenience, please try again.',
   // ===== METADATA =====
   "meta.description" => "Team Lead and Full-Stack Software Engineer based in Colombia, building production software across TypeScript, AWS, React, PHP/MySQL and Go.",
   "meta.locale" => "en_US",
