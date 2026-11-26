@@ -28,8 +28,8 @@ $languages = [
   "ja" => ["language.japanese", "jp.svg"]
 ];
 ?>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/byuwur/md.view@v3.5/md.min.css" referrerpolicy="no-referrer" />
-<script src="https://cdn.jsdelivr.net/gh/byuwur/md.view@v3.5/md.min.js" referrerpolicy="no-referrer" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/byuwur/md.view@v3.6/md.min.css" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/gh/byuwur/md.view@v3.6/md.min.js" referrerpolicy="no-referrer" defer></script>
 <style>
   .policy-source {
     white-space: pre-wrap;

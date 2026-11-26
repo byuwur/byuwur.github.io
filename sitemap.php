@@ -15,8 +15,8 @@ $languages = [
   "ja" => ["language.japanese", "jp.svg"],
 ];
 ?>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/byuwur/xml.view@v2.4/xml.min.css" referrerpolicy="no-referrer" />
-<script src="https://cdn.jsdelivr.net/gh/byuwur/xml.view@v2.4/xml.min.js" referrerpolicy="no-referrer" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/byuwur/xml.view@v2.5/xml.min.css" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/gh/byuwur/xml.view@v2.5/xml.min.js" referrerpolicy="no-referrer" defer></script>
 <style>
   body:has(.sitemap-page) :is(.side-video, #bywr-accessibility) {
     display: none;
