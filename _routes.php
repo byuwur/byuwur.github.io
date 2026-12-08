@@ -124,6 +124,7 @@ $routes = [
     "canonical" => "https://byuwur.co/v1/ja",
   ]],
   // files
+  "/dotview" => ["FILE" => "/dotview.html"],
   "/{$ROUTE_RESUME}" => ["FILE" => "/Andres-Trujillo-Mateus-Resume.ES.pdf"],
   "/{$ROUTE_RESUME}.{$ROUTE_ES}" => ["FILE" => "/Andres-Trujillo-Mateus-Resume.ES.pdf"],
   "/{$ROUTE_RESUME}.{$ROUTE_EN}" => ["FILE" => "/Andres-Trujillo-Mateus-Resume.EN.pdf"],
