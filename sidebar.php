@@ -50,10 +50,10 @@ require_once "{$TO_HOME}/_common.php";
     <div id="theme-drop" class="accordion-collapse collapse bg-dark-transparent" data-bs-parent="#bywr-sidebar">
     </div-->
     <div class="d-flex flex-row">
-      <a class="bywr-sidebar-option" href="javascript:document.getElementById('themesheet').setAttribute('href','css/v2.light.css');set_cookie('theme','light');" role="button"
+      <a class="bywr-sidebar-option" href="javascript:$('#themesheet').attr('href','css/v2.light.css');set_cookie('theme','light');" role="button"
         title="<?= escape_html($LANG["theme.light.title"]) ?>" aria-label="<?= escape_html($LANG["theme.light.title"]) ?>"><i class="fas fa-sun"></i><?= escape_html($LANG["theme.light"]) ?><i
           class="fas fa-angle-right ms-auto"></i></a>
-      <a class="bywr-sidebar-option" href="javascript:document.getElementById('themesheet').setAttribute('href','css/v2.dark.css');set_cookie('theme','dark');" role="button"
+      <a class="bywr-sidebar-option" href="javascript:$('#themesheet').attr('href','css/v2.dark.css');set_cookie('theme','dark');" role="button"
         title="<?= escape_html($LANG["theme.dark.title"]) ?>" aria-label="<?= escape_html($LANG["theme.dark.title"]) ?>"><i class="fas fa-moon"></i><?= escape_html($LANG["theme.dark"]) ?><i
           class="fas fa-angle-right ms-auto"></i></a>
     </div>

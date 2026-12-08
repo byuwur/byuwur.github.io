@@ -81,8 +81,8 @@ $languages = [
 </section>
 <script>
   (() => {
-    const article = document.getElementById("policy-document");
-    window.byMDviewer?.(article, article.querySelector("pre").textContent, {
+    const article = $("#policy-document");
+    window.byMDviewer?.(article[0], article.find("pre").text(), {
       theme: "light",
       toolbar: true,
       credits: true,

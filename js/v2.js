@@ -1,4 +1,11 @@
 "use strict";
+/*
+ * File: js/v2.js
+ * Desc: Initializes interactions for the v2 portfolio layout.
+ * Deps: jQuery.
+ * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+ */
+
 $(() => {
   // Typing text
   if ($("#typed").length) {
@@ -13,6 +20,6 @@ $(() => {
       loop: true,
       strings
     });
-    document.addEventListener("bySPA:before-unload", () => typed.destroy(), { once: true });
+    $(document).one("bySPA:before-unload", () => typed.destroy());
   }
 });

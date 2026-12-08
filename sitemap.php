@@ -63,15 +63,13 @@ $languages = [
 </section>
 <script>
   (() => {
-    const article = document.getElementById("sitemap-document");
+    const article = $("#sitemap-document");
     <?php if ($sitemap !== false): ?>
-      const viewer = window.byXMLviewer?.(article, article.querySelector("pre").textContent, {
+      const viewer = window.byXMLviewer?.(article[0], article.find("pre").text(), {
         theme: "light",
         search: true
       });
-      document.addEventListener("bySPA:before-unload", () => viewer?.destroy(), {
-        once: true
-      });
+      $(document).one("bySPA:before-unload", () => viewer?.destroy());
     <?php endif; ?>
   })();
 </script>

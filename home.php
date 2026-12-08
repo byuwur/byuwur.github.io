@@ -588,13 +588,12 @@ require_once "{$TO_HOME}/_common.php";
           if (requestedSettings) controls.open();
         }
         sync();
-        const panel = document.getElementById("privacy-controls");
+        const panel = $("#privacy-controls");
         const suffix = inlineSettings?.dataset.projectSuffix || "";
-        panel.querySelector("[data-policy]").href = new URL("privacy" + suffix, siteRoot).href;
-        panel.querySelector("[data-cookies]").href = new URL("cookies" + suffix, siteRoot).href;
+        panel.find("[data-policy]").attr("href", new URL("privacy" + suffix, siteRoot).href);
+        panel.find("[data-cookies]").attr("href", new URL("cookies" + suffix, siteRoot).href);
         if (inlineSettings) {
-          document.getElementById("settings-link").hidden = false;
-          document.querySelector("[data-settings-divider]").hidden = false;
+          $("#settings-link, [data-settings-divider]").prop("hidden", false);
         }
       }
       // ===== NAVIGATION AND LINK CLICKS =====
@@ -608,7 +607,7 @@ require_once "{$TO_HOME}/_common.php";
         const next = (production || local) && event.detail.uri !== "/privacy.php" ? route(url) : undefined;
         if (page?.path !== next?.path) generation++;
         page = next;
-        inlineSettings = document.querySelector("[data-privacy-inline]");
+        inlineSettings = $("[data-privacy-inline]")[0];
         mountControls();
       }
 
