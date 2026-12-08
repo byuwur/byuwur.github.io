@@ -3,6 +3,13 @@ name: project-native-workflow
 description: Adopt or recover a simple, project-native engineering and contribution workflow from the companion guidance files. Use when asked to work according to these standards or resume an interrupted task under them.
 ---
 
+<!--
+  File: SKILL.md
+  Desc: Describes the project-native contribution workflow.
+  Deps: None.
+  Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+-->
+
 # Project-native workflow
 
 Adopt the working approach **Simple is complicated enough**: complete the authorized task with clear, direct code, justified complexity, and evidence for the result.

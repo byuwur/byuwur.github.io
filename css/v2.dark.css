@@ -1,3 +1,10 @@
+/*
+ * File: css/v2.dark.css
+ * Desc: Defines the v2 dark portfolio stylesheet.
+ * Deps: None.
+ * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+ */
+
 :root {
   --primary-color: #e44;
 }

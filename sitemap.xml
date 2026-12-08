@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  File: sitemap.xml
+  Desc: Lists public URLs for search engine crawlers.
+  Deps: None.
+  Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+-->
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Portfolio -->
   <url>

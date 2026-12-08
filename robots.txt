@@ -1,3 +1,8 @@
+# File: robots.txt
+# Desc: Defines crawler access rules and advertises the sitemap.
+# Deps: None.
+# Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+
 User-agent: *
 Allow: /
 

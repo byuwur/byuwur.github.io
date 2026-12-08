@@ -1,3 +1,10 @@
+/*
+ * File: _common.css
+ * Desc: Defines shared styles for navigation, layout and application controls.
+ * Deps: None.
+ * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+ */
+
 :root {
   --primary-color: #600;
   --secondary-color: #000;

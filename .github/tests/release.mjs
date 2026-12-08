@@ -1,5 +1,12 @@
 import "./cleanup.mjs";
-/** @file Exercise actual Git history formatting and the history-only GitHub publication contract. */
+/**
+ * File: .github/tests/release.mjs
+ * Desc: Exercise actual Git history formatting and the history-only GitHub publication contract.
+ * Deps: ./cleanup.mjs, node:assert/strict, node:fs/promises, node:path, node:test, ../scripts/release.mjs.
+ * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+ *
+ * @file Exercise actual Git history formatting and the history-only GitHub publication contract.
+ */
 import assert from "node:assert/strict";
 import * as fs from "node:fs/promises";
 import path from "node:path";

@@ -1,4 +1,11 @@
 "use strict";
+/*
+ * File: js/v0.js
+ * Desc: Initializes interactions for the v0 portfolio layout.
+ * Deps: jQuery.
+ * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+ */
+
 $(() => {
   // ===== MOBILE MENU =====
   /**

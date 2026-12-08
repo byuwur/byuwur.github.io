@@ -1,7 +1,7 @@
 <!--
   File: CODING_STANDARDS.md
   Desc: Defines the canonical engineering policy for repository contributions.
-
+  Deps: None.
   Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
 -->
 
@@ -202,6 +202,8 @@ Keep browser setup reproducible and bounded. Reuse installed or cached tools, or
 New implementations must include key comments immediately above non-obvious logic. Explain intent, invariants, ownership, cleanup, trust boundaries, compatibility, ordering constraints, and important edge cases where the code alone does not explain them.
 
 Avoid narrating obvious syntax, decorative verbosity, and comments that compensate for misleading names. A short explanation of why an unusual branch exists is more valuable than a paragraph describing each statement. Inaccurate comments are worse than absent ones. Keep wording plain and direct: `HTML element to measure.` is enough when no further detail is needed. Do not add generic filler or make simple behavior sound complicated.
+
+Reserve new PHP file headers for public entry points with business rules or integration constraints that need explanation. Omit boilerplate from redirects, directory guards, templates, and routine handlers whose paths and imports explain their purpose. Preserve existing license and attribution notices.
 
 Use single-line section headings at meaningful responsibility changes. Write `// ===== SECTION =====` in PHP, JavaScript and Go, `/* ===== SECTION ===== */` in CSS, and the equivalent native comment in other languages. Use uppercase, descriptive titles and align the order in sibling implementations. Keep `// === PHP ===` immediately after PHP bootstrap imports when application code follows. Use `//` for other single-line JavaScript comments. Retain necessary multiline file/license/documentation blocks and tool directives. The `/* HTML */` annotation is an explicit exception: place it directly before a complete literal as described in [Embedded HTML](#embedded-html).
 

@@ -1,5 +1,12 @@
 # byUwUr’s portfolio
 
+<!--
+  File: README.md
+  Desc: Introduces byUwUr’s portfolio and documents its usage and setup.
+  Deps: None.
+  Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
+-->
+
 Portfolio, projects and résumé, built on SPA.php.
 
 ## Index
