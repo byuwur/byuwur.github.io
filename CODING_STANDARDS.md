@@ -181,6 +181,8 @@ For shared options in related components, keep equivalent names, defaults, valid
 
 ## 13. Fix invariants and test actual risks
 
+Before implementing a change, list the files you expect to edit and read each existing file in full. If another file becomes necessary, read it in full before editing it. After editing, verify the expected behavior through functional checks, relevant test files, or both, including affected workflow paths. Commit or publish only after the applicable checks pass on the changes being delivered.
+
 For a bug, identify the invariant that failed, reproduce the failure, check the nearest opposite or boundary case, and fix the owner of that invariant. Inspect adjacent transitions and equivalent entry paths before declaring the repair complete. Update the contract where clarification is needed.
 
 Reuse an existing regression test when it demonstrates the failure before the fix and the expected behavior after it. Extend existing coverage or add a focused regression test when a meaningful case remains uncovered and automation is practical.
@@ -360,6 +362,8 @@ Published landing pages need valid static titles, descriptions, canonical URLs, 
 ## 22. Versions and release references
 
 Keep one documented version authority in the owning source or project metadata. When an upgrade is requested, update that authority and its date comment where applicable; standalone JavaScript libraries that expose `VERSION` use that source value. Check every applicable reference: runtime attribution, versioned imports, companion integrations, documentation, examples, CI refs, and test expectations. Preserve deliberate `@latest` examples and explicitly held dependency pins. Do not change other libraries' versions unless they are part of the requested scope.
+
+Publish a package only after the required checks and build pass both on the release tag and in the release branch’s push workflow for the same commit. When the branch and tag are pushed together, wait for the branch result. A missing result, an unsuccessful run, or an unverifiable result must block publication. Apply the same checks to manual retries and verify that the published GitHub release belongs to the tagged commit before retrying npm.
 
 During coordinated release preparation, use sibling source files for local development and validation when available. Before committing a consumer, verify that its pinned Git refs and package versions resolve from a clean checkout. Keep the last compatible published version until its replacement is available. Check the import paths against the release layout.
 
