@@ -36,7 +36,7 @@ jobs:
           echo 'DB_NAME=""' >> .env
           echo 'DB_PORT=""' >> .env
           echo 'APP_ENV="DEV"' >> .env
-          echo 'APP_VERSION="12.4"' >> .env
+          echo 'APP_VERSION="13.0"' >> .env
           echo 'SENDGRID_API_KEY="${{ secrets.SENDGRID_API_KEY }}"' >> .env
           echo 'RECAPTCHA_KEY="${{ secrets.RECAPTCHA_KEY }}"' >> .env
           echo 'GOOGLE_ANALYTICS_4_API_KEY="${{ secrets.GOOGLE_ANALYTICS_4_API_KEY }}"' >> .env
