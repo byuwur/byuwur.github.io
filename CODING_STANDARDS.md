@@ -42,6 +42,8 @@ Distinguish essential complexity imposed by the problem from accidental complexi
 
 ## 2. Make abstractions earn their existence
 
+Preserve working logic wherever it already meets the requirement. When a behavior must change, make the smallest readable edit to the code responsible and leave unrelated control flow intact.
+
 Prefer improvements in this order:
 
 1. Delete unnecessary code.
@@ -181,7 +183,9 @@ For shared options in related components, keep equivalent names, defaults, valid
 
 ## 13. Fix invariants and test actual risks
 
-Before implementing a change, list the files you expect to edit and read each existing file in full. If another file becomes necessary, read it in full before editing it. After editing, verify the expected behavior through functional checks, relevant test files, or both, including affected workflow paths. Commit or publish only after the applicable checks pass on the changes being delivered.
+Before implementing a change, list the files you expect to edit and read each existing file in full at least once. Use that first pass to plan related edits and make them together. If another file becomes necessary, read it in full before editing it.
+
+After editing, verify the expected behavior through functional checks, relevant test files, or both, including affected workflow paths. Commit or publish only after the applicable checks pass on the changes being delivered.
 
 For a bug, identify the invariant that failed, reproduce the failure, check the nearest opposite or boundary case, and fix the owner of that invariant. Inspect adjacent transitions and equivalent entry paths before declaring the repair complete. Update the contract where clarification is needed.
 
