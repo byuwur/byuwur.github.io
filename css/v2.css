@@ -93,9 +93,7 @@ section {
   position: absolute;
   inset: -1rem -1rem -0.75rem;
   z-index: -1;
-  -webkit-backdrop-filter: blur(0.125rem);
   backdrop-filter: blur(0.125rem);
-  -webkit-mask-image: linear-gradient(#000 50%, transparent);
   mask-image: linear-gradient(#000 50%, transparent);
   pointer-events: none;
 }
@@ -112,17 +110,12 @@ section {
   opacity: 0;
   overflow-y: auto;
   background: #0007;
-  -moz-transform: translateY(1rem);
-  -webkit-transform: translateY(1rem);
   transform: translateY(1rem);
-  -webkit-backdrop-filter: blur(0.25rem);
   backdrop-filter: blur(0.25rem);
 }
 .project:hover .project-description,
 .project:focus-within .project-description {
   opacity: 1;
-  -moz-transform: translateY(0);
-  -webkit-transform: translateY(0);
   transform: translateY(0);
 }
 .project .project-description i {

@@ -11,8 +11,6 @@ html {
 }
 body {
   font-size: 1rem;
-}
-body {
   background: #000;
   color: #fff;
 }
@@ -37,8 +35,6 @@ a {
   overflow-x: hidden;
   z-index: 999;
   background: #0007;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 75rem) {
@@ -49,10 +45,6 @@ a {
 @media (max-width: 50rem) {
   #mnm-aside {
     width: 18rem;
-    -moz-transform: translateX(-18rem);
-    -webkit-transform: translateX(-18rem);
-    -ms-transform: translateX(-18rem);
-    -o-transform: translateX(-18rem);
     transform: translateX(-18rem);
     padding-top: 4rem;
   }
@@ -96,8 +88,6 @@ a {
   position: relative;
   padding: 0.625rem 0;
   font-family: "Quicksand", Arial, sans-serif;
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 #mnm-aside #mnm-main-menu ul li a:after {
@@ -109,15 +99,7 @@ a {
   right: 0;
   background-color: #fff;
   visibility: hidden;
-  -webkit-transform: scaleX(0);
-  -moz-transform: scaleX(0);
-  -ms-transform: scaleX(0);
-  -o-transform: scaleX(0);
   transform: scaleX(0);
-  -webkit-transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  -moz-transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  -ms-transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  -o-transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 #mnm-aside #mnm-main-menu ul li a:hover {
@@ -126,10 +108,6 @@ a {
 }
 #mnm-aside #mnm-main-menu ul li a:hover:after {
   visibility: visible;
-  -webkit-transform: scaleX(1);
-  -moz-transform: scaleX(1);
-  -ms-transform: scaleX(1);
-  -o-transform: scaleX(1);
   transform: scaleX(1);
 }
 #mnm-aside #mnm-main-menu ul li.mnm-active a {
@@ -137,10 +115,6 @@ a {
 }
 #mnm-aside #mnm-main-menu ul li.mnm-active a:after {
   visibility: visible;
-  -webkit-transform: scaleX(1);
-  -moz-transform: scaleX(1);
-  -ms-transform: scaleX(1);
-  -o-transform: scaleX(1);
   transform: scaleX(1);
 }
 #mnm-aside .mnm-footer {
@@ -189,8 +163,6 @@ a {
 #mnm-main {
   width: 80%;
   float: right;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 75rem) {
@@ -247,7 +219,6 @@ a {
 }
 #mnm-hero .flexslider .flex-control-nav li a {
   background: #0003;
-  -webkit-box-shadow: none;
   box-shadow: none;
   width: 0.75rem;
   height: 0.75rem;
@@ -358,10 +329,6 @@ body.offcanvas {
   overflow-x: hidden;
 }
 body.offcanvas #mnm-aside {
-  -moz-transform: translateX(0);
-  -webkit-transform: translateX(0);
-  -ms-transform: translateX(0);
-  -o-transform: translateX(0);
   transform: translateX(0);
   width: 18rem;
   background: #000;
@@ -371,10 +338,6 @@ body.offcanvas #mnm-aside {
 body.offcanvas #mnm-main,
 body.offcanvas .mnm-nav-toggle {
   top: 0;
-  -moz-transform: translateX(18rem);
-  -webkit-transform: translateX(18rem);
-  -ms-transform: translateX(18rem);
-  -o-transform: translateX(18rem);
   transform: translateX(18rem);
 }
 .mnm-blog,
@@ -448,9 +411,6 @@ body.offcanvas .mnm-nav-toggle {
   top: 5rem;
   right: -6.25rem;
   width: 80%;
-  -webkit-box-shadow: 0 2.25rem 4.875rem -1.5rem #fff5;
-  -moz-box-shadow: 0 2.25rem 4.875rem -1.5rem #fff5;
-  box-shadow: 0 2.25rem 4.875rem -1.5rem #fff5;
 }
 /* ===== ABOUT AND SERVICES ===== */
 .about-desc {
@@ -477,17 +437,9 @@ body.offcanvas .mnm-nav-toggle {
   background-color: #fff;
   color: #000;
   position: relative;
-  -webkit-box-shadow: none !important;
-  -moz-box-shadow: none !important;
-  -ms-box-shadow: none !important;
-  -o-box-shadow: none !important;
   box-shadow: none !important;
 }
 .panel {
-  -webkit-box-shadow: none !important;
-  -moz-box-shadow: none !important;
-  -ms-box-shadow: none !important;
-  -o-box-shadow: none !important;
   box-shadow: none !important;
   border: none;
 }
@@ -539,13 +491,7 @@ body.offcanvas .mnm-nav-toggle {
 .blog-entry .blog-img img {
   position: relative;
   max-width: 100%;
-  -webkit-transform: scale(1);
-  -moz-transform: scale(1);
-  -ms-transform: scale(1);
-  -o-transform: scale(1);
   transform: scale(1);
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 .blog-entry .desc h3 {
@@ -576,10 +522,6 @@ body.offcanvas .mnm-nav-toggle {
   color: #fff;
 }
 .blog-entry:hover .blog-img img {
-  -webkit-transform: scale(1.1);
-  -moz-transform: scale(1.1);
-  -ms-transform: scale(1.1);
-  -o-transform: scale(1.1);
   transform: scale(1.1);
 }
 .overlap {
@@ -612,8 +554,6 @@ body.offcanvas .mnm-nav-toggle {
   right: 0;
   background: #000e;
   opacity: 0;
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 .project .desc .con {
@@ -636,9 +576,6 @@ body.offcanvas .mnm-nav-toggle {
   color: #fff;
   padding: 0.25rem;
   background: #aaa;
-  -webkit-border-radius: 0.25rem;
-  -moz-border-radius: 0.25rem;
-  -ms-border-radius: 0.25rem;
   border-radius: 0.25rem;
 }
 .project .desc .con .icon i {
@@ -646,9 +583,6 @@ body.offcanvas .mnm-nav-toggle {
   color: #fff;
   padding: 0.25rem;
   background: #555;
-  -webkit-border-radius: 0.25rem;
-  -moz-border-radius: 0.25rem;
-  -ms-border-radius: 0.25rem;
   border-radius: 0.25rem;
 }
 .project .desc h3 {
@@ -657,26 +591,9 @@ body.offcanvas .mnm-nav-toggle {
   font-weight: 525;
   text-transform: uppercase;
   letter-spacing: 0.0625rem;
-  -webkit-transition:
-    -webkit-transform 0.3s,
-    opacity 0.3s;
-  -webkit-transition:
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  transition:
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  -o-transition:
-    transform 0.3s,
-    opacity 0.3s;
   transition:
     transform 0.3s,
     opacity 0.3s;
-  transition:
-    transform 0.3s,
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  -webkit-transform: translate3d(0, -1rem, 0);
   transform: translate3d(0, -1rem, 0);
   margin-bottom: 1rem;
 }
@@ -687,26 +604,9 @@ body.offcanvas .mnm-nav-toggle {
   display: block;
   color: #eee;
   font-size: 1.125rem;
-  -webkit-transition:
-    -webkit-transform 0.3s,
-    opacity 0.3s;
-  -webkit-transition:
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  transition:
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  -o-transition:
-    transform 0.3s,
-    opacity 0.3s;
   transition:
     transform 0.3s,
     opacity 0.3s;
-  transition:
-    transform 0.3s,
-    opacity 0.3s,
-    -webkit-transform 0.3s;
-  -webkit-transform: translate3d(0, 1rem, 0);
   transform: translate3d(0, 1rem, 0);
 }
 .project .desc span a {
@@ -719,12 +619,10 @@ body.offcanvas .mnm-nav-toggle {
   }
   .project .desc h3 {
     font-style: 1.75rem;
-    -webkit-transform: translate3d(0, 0, 0);
     transform: translate3d(0, 0, 0);
     color: #fff;
   }
   .project .desc span {
-    -webkit-transform: translate3d(0, 0, 0);
     transform: translate3d(0, 0, 0);
   }
 }
@@ -732,12 +630,8 @@ body.offcanvas .mnm-nav-toggle {
   opacity: 1;
   background: #000b;
 }
-.project:hover .desc h3 {
-  -webkit-transform: translate3d(0, 0, 0);
-  transform: translate3d(0, 0, 0);
-}
+.project:hover .desc h3,
 .project:hover .desc span {
-  -webkit-transform: translate3d(0, 0, 0);
   transform: translate3d(0, 0, 0);
 }
 .project-desc h2 {
@@ -777,9 +671,6 @@ body.offcanvas .mnm-nav-toggle {
 #get-in-touch .btn-learn {
   padding: 1rem 1.875rem !important;
   font-size: 0.875rem;
-  -webkit-border-radius: 1.875rem;
-  -moz-border-radius: 1.875rem;
-  -ms-border-radius: 1.875rem;
   border-radius: 1.875rem;
 }
 .mnm-social {
@@ -791,7 +682,6 @@ body.offcanvas .mnm-nav-toggle {
   padding: 0;
   margin: 0;
   list-style: none;
-  display: -moz-inline-stack;
   display: inline-block;
   zoom: 1;
   display: inline;
@@ -800,13 +690,9 @@ body.offcanvas .mnm-nav-toggle {
   font-size: 1.375rem;
   color: #fff;
   padding: 0.625rem;
-  display: -moz-inline-stack;
   display: inline-block;
   zoom: 1;
   display: inline;
-  -webkit-border-radius: 0.5rem;
-  -moz-border-radius: 0.5rem;
-  -ms-border-radius: 0.5rem;
   border-radius: 0.5rem;
 }
 @media (max-width: 50rem) {
@@ -853,9 +739,6 @@ body.offcanvas .mnm-nav-toggle {
   display: table;
   text-align: center;
   background: #fff1;
-  -webkit-border-radius: 0.125rem;
-  -moz-border-radius: 0.125rem;
-  -ms-border-radius: 0.125rem;
   border-radius: 0.125rem;
 }
 .mnm-feature .mnm-icon i {
@@ -919,19 +802,12 @@ body.offcanvas .mnm-nav-toggle {
   margin: 0.125rem;
 }
 .pagination li a {
-  color: #fff;
   background: transparent;
   color: #fff;
   margin: 0.125rem;
-  -webkit-border-radius: 0;
-  -moz-border-radius: 0;
-  -ms-border-radius: 0;
   border-radius: 0;
 }
 .pagination li a:first-child {
-  -webkit-border-radius: 0.125rem;
-  -moz-border-radius: 0.125rem;
-  -ms-border-radius: 0.125rem;
   border-radius: 0.125rem;
 }
 .pagination li a:hover,
@@ -964,12 +840,7 @@ body.offcanvas .mnm-nav-toggle {
   font-weight: 425;
   text-transform: uppercase;
   letter-spacing: 0.0625rem;
-  -webkit-border-radius: 0.125rem;
-  -moz-border-radius: 0.125rem;
-  -ms-border-radius: 0.125rem;
   border-radius: 0.125rem;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
   transition: 0.5s;
   padding: 0.5rem 1rem !important;
 }
@@ -986,7 +857,6 @@ body.offcanvas .mnm-nav-toggle {
 .btn:hover,
 .btn:active,
 .btn:focus {
-  -webkit-box-shadow: none !important;
   box-shadow: none !important;
   outline: none !important;
 }
@@ -1104,37 +974,27 @@ body.offcanvas .mnm-nav-toggle {
   background: none;
   border: 0.125rem solid gray;
   font-size: 1rem;
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 .btn-outline:hover,
 .btn-outline:focus,
 .btn-outline:active {
-  -webkit-box-shadow: none;
   box-shadow: none;
 }
 .form-control {
   color: #fff;
-  -webkit-appearance: none;
-  -moz-appearance: none;
   appearance: none;
-  -webkit-box-shadow: none;
   box-shadow: none;
   background: transparent;
   border: 0.125rem solid #fff2;
   height: 3.375rem;
   font-size: 1rem;
   font-weight: 425;
-  -webkit-border-radius: 0;
-  -moz-border-radius: 0;
-  -ms-border-radius: 0;
   border-radius: 0;
 }
 .form-control:active,
 .form-control:focus {
   outline: none;
-  -webkit-box-shadow: none;
   box-shadow: none;
   border-color: #0ab;
 }
@@ -1148,9 +1008,7 @@ body.offcanvas .mnm-nav-toggle {
   text-decoration: none;
 }
 .mnm-nav-toggle.active span::before,
-.mnm-nav-toggle.active span::after {
-  background: #fff;
-}
+.mnm-nav-toggle.active span::after,
 .mnm-nav-toggle.dark.active i::before,
 .mnm-nav-toggle.dark.active i::after {
   background: #fff;
@@ -1170,8 +1028,6 @@ body.offcanvas .mnm-nav-toggle {
   height: 0.125rem;
   color: #fff;
   font: bold 0.875rem Helvetica;
-  -webkit-transition: all 0.2s ease-out;
-  -o-transition: all 0.2s ease-out;
   transition: all 0.2s ease-out;
 }
 .mnm-nav-toggle span::before,
@@ -1182,23 +1038,17 @@ body.offcanvas .mnm-nav-toggle {
   background: #fff;
   position: absolute;
   left: 0;
-  -webkit-transition: 0.2s;
-  -o-transition: 0.2s;
   transition: 0.2s;
 }
 .mnm-nav-toggle.dark span {
   position: relative;
   color: #fff;
   background: #fff;
-  -webkit-transition: all 0.2s ease-out;
-  -o-transition: all 0.2s ease-out;
   transition: all 0.2s ease-out;
 }
 .mnm-nav-toggle.dark span::before,
 .mnm-nav-toggle.dark span::after {
   background: #fff;
-  -webkit-transition: 0.2s;
-  -o-transition: 0.2s;
   transition: 0.2s;
 }
 .mnm-nav-toggle span::before {
@@ -1219,19 +1069,11 @@ body.offcanvas .mnm-nav-toggle {
 .mnm-nav-toggle.active span::before {
   top: 45%;
   width: 100%;
-  -webkit-transform: rotateZ(45deg);
-  -moz-transform: rotateZ(45deg);
-  -ms-transform: rotateZ(45deg);
-  -o-transform: rotateZ(45deg);
   transform: rotateZ(45deg);
 }
 .mnm-nav-toggle.active span::after {
   bottom: 45%;
   width: 100%;
-  -webkit-transform: rotateZ(-45deg);
-  -moz-transform: rotateZ(-45deg);
-  -ms-transform: rotateZ(-45deg);
-  -o-transform: rotateZ(-45deg);
   transform: rotateZ(-45deg);
 }
 .mnm-nav-toggle {
@@ -1243,8 +1085,6 @@ body.offcanvas .mnm-nav-toggle {
   opacity: 1;
   visibility: hidden;
   padding: 1.25rem;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
   transition: 0.5s;
 }
 @media (max-width: 50rem) {
@@ -1302,8 +1142,6 @@ body.offcanvas .mnm-nav-toggle {
 }
 #sticky_item {
   overflow: hidden;
-  -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 #sticky_item.is_stuck {
