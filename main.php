@@ -24,7 +24,7 @@ foreach ($LANG["skills.sections"] as $skillSection)
 <script src="<?= "{$HOME_PATH}/js/v2.js" ?>" defer></script>
 <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <!-- BODY -->
-<div class="app-container">
+<div class="app-container" data-bs-theme="<?= $APP_THEME ?>">
   <div class="social-icons light-links">
     <a href="<?= escape_html($LANG["social.linkedin.url"]) ?>" target="_blank" title="<?= escape_html($LANG["social.linkedin"]) ?>" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["social.linkedin"]) ?>"
       aria-label="<?= escape_html($LANG["social.linkedin"]) ?>">
@@ -195,22 +195,8 @@ foreach ($LANG["skills.sections"] as $skillSection)
     </div>
   </section>
 </div>
-<!-- BODY -->
 <script>
-  "use strict";
-  $(() => {
-    byCommon.init();
-    if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");
-    if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");
-    /* const twitchEmbedScript = document.createElement("script"),
-      twitchEmbedOnLoad = () => {
-        new Twitch.Embed("twitch", { width: "100%", height: 480, channel: "byuwur", allowfullscreen: false, : true, muted: true, theme: "dark", parent: ["byuwur.co"] });
-      };
-    twitchEmbedScript.src = "https://embed.twitch.tv/embed/v1.js";
-    twitchEmbedScript.onload = twitchEmbedOnLoad;
-    document.head.appendChild(twitchEmbedScript); */
-    console.log("PHP_VERSION=", <?= js_encode(PHP_VERSION) ?>, "PHP_OS=", <?= js_encode(PHP_OS) ?>, "PHP_SAPI=", <?= js_encode(PHP_SAPI) ?>);
-  });
+  $("#page-icon, #shortcut-icon").attr("href", bySPA.buildRequestURL("/img/favicon.png"));
 </script>
 <?php
 while (ob_get_level() > 0)

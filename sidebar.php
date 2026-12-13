@@ -43,19 +43,13 @@ require_once "{$TO_HOME}/_common.php";
       <a class="bywr-sidebar-option" href="<?= "/{$ROUTE_EN}" ?>" title="<?= escape_html($LANG["language.english"]) ?>" aria-label="<?= escape_html($LANG["language.english"]) ?>"><img
           class="inline-logo" src="<?= "{$HOME_PATH}/img/gb.svg" ?>" alt="<?= escape_html($LANG["resume.en.alt"]) ?>" /> <?= escape_html($LANG["language.english"]) ?><i class="fas fa-angle-right ms-auto"></i></a>
     </div>
-    <!--button class="accordion-header accordion-button p-2o5 collapsed" data-bs-toggle="collapse" data-bs-target="#theme-drop" aria-expanded="false" aria-controls="theme-drop"
-      title="<?= escape_html($LANG["theme.selector"]) ?>" aria-label="<?= escape_html($LANG["theme.selector"]) ?>">
-      <i class="fas fa-palette"></i><span><?= escape_html($LANG["theme.selector"]) ?></span>
-    </button>
-    <div id="theme-drop" class="accordion-collapse collapse bg-dark-transparent" data-bs-parent="#bywr-sidebar">
-    </div-->
-    <div class="d-flex flex-row">
-      <a class="bywr-sidebar-option" href="javascript:$('#themesheet').attr('href','css/v2.light.css');set_cookie('theme','light');" role="button"
-        title="<?= escape_html($LANG["theme.light.title"]) ?>" aria-label="<?= escape_html($LANG["theme.light.title"]) ?>"><i class="fas fa-sun"></i><?= escape_html($LANG["theme.light"]) ?><i
-          class="fas fa-angle-right ms-auto"></i></a>
-      <a class="bywr-sidebar-option" href="javascript:$('#themesheet').attr('href','css/v2.dark.css');set_cookie('theme','dark');" role="button"
-        title="<?= escape_html($LANG["theme.dark.title"]) ?>" aria-label="<?= escape_html($LANG["theme.dark.title"]) ?>"><i class="fas fa-moon"></i><?= escape_html($LANG["theme.dark"]) ?><i
-          class="fas fa-angle-right ms-auto"></i></a>
+    <div class="d-flex" role="group" aria-label="<?= escape_html($LANG["theme.selector"]) ?>">
+      <?php foreach (["light" => "sun", "dark" => "moon"] as $theme => $icon): ?>
+        <button type="button" class="bywr-sidebar-option text-white" data-theme-choice="<?= $theme ?>" aria-pressed="<?= $APP_THEME === $theme ? "true" : "false" ?>"
+          title="<?= escape_html($LANG["theme.$theme.title"]) ?>" aria-label="<?= escape_html($LANG["theme.$theme.title"]) ?>">
+          <i class="fas fa-<?= $icon ?>"></i><?= escape_html($LANG["theme.$theme"]) ?><i class="fas fa-angle-right ms-auto"></i>
+        </button>
+      <?php endforeach ?>
     </div>
     <p class="m-0 p-2 border-top" style="font-size: 0.75rem;"><?= $LANG["footer.html"] ?></p>
   </div>
