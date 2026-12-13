@@ -7,9 +7,8 @@ require_once "{$TO_HOME}/_common.php";
 // === PHP ===
 
 // ===== POLICY SOURCE =====
-$notice = $_GET["notice"] ?? "privacy";
-if (!is_string($notice) || !isset($routes["/legal/{$notice}/{$APP_LANG}"]["FILE"])) $notice = "privacy";
-$sourceRoute = "/legal/{$notice}/{$APP_LANG}";
+$policyPath = array_search($_GET["notice"] ?? "privacy", $policyNotices, true) ?: "/privacy";
+$sourceRoute = "{$policyPath}/raw/{$APP_LANG}";
 $sourceFile = $TO_HOME . $routes[$sourceRoute]["FILE"];
 $markdown = is_readable($sourceFile) ? file_get_contents($sourceFile) : false;
 if ($markdown === false) {
@@ -19,7 +18,6 @@ if ($markdown === false) {
 $policyTitle = ltrim(strtok($markdown, "\r\n"), "# ");
 
 // ===== POLICY LINKS =====
-$policyPath = array_search($notice, $policyNotices, true);
 $projectSuffix = strstr(substr($policyPath, 1), "/") ?: "";
 $hasAnalyticsSettings = $projectSuffix !== "/files.host";
 $languages = [
