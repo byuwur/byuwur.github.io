@@ -196,7 +196,7 @@ $LANG = [
     [
       "title" => "MD.edit",
       "ent" => "byUwUr",
-      "desc" => "Markdownをビジュアル編集。",
+      "desc" => "Markdownのビジュアル編集とプレビュー。",
       "year" => "2026",
       "image" => "/img/work/md-edit.jpg",
       "class" => "web",
@@ -230,7 +230,7 @@ $LANG = [
     [
       "title" => "MD.view",
       "ent" => "byUwUr",
-      "desc" => "Markdownを読みやすく表示。",
+      "desc" => "表とタスクリスト付きのMarkdown表示。",
       "year" => "2026",
       "image" => "/img/work/md.jpg",
       "class" => "web",
@@ -270,7 +270,7 @@ $LANG = [
     [
       "title" => "JSON.view",
       "ent" => "byUwUr",
-      "desc" => "折りたためるJSONビューアー。",
+      "desc" => "折りたためるJSONツリー。",
       "year" => "2024",
       "image" => "/img/work/json.jpg",
       "class" => "web",

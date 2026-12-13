@@ -196,7 +196,7 @@ $LANG = [
     [
       "title" => "MD.edit",
       "ent" => "byUwUr",
-      "desc" => "Visual Markdown editing.",
+      "desc" => "Visual Markdown editing and preview.",
       "year" => "2026",
       "image" => "/img/work/md-edit.jpg",
       "class" => "web",
@@ -230,7 +230,7 @@ $LANG = [
     [
       "title" => "MD.view",
       "ent" => "byUwUr",
-      "desc" => "Embeddable Markdown renderer.",
+      "desc" => "Markdown with tables and task lists.",
       "year" => "2026",
       "image" => "/img/work/md.jpg",
       "class" => "web",
@@ -270,7 +270,7 @@ $LANG = [
     [
       "title" => "JSON.view",
       "ent" => "byUwUr",
-      "desc" => "Readable, collapsible JSON.",
+      "desc" => "Collapsible JSON trees.",
       "year" => "2024",
       "image" => "/img/work/json.jpg",
       "class" => "web",
@@ -310,7 +310,7 @@ $LANG = [
     [
       "title" => "CSV.view",
       "ent" => "byUwUr",
-      "desc" => "Searchable CSV and TSV tables.",
+      "desc" => "Searchable, sortable CSV and TSV tables.",
       "year" => "2026",
       "image" => "/img/work/csv.jpg",
       "class" => "web",
@@ -344,7 +344,7 @@ $LANG = [
     [
       "title" => "CODE.view",
       "ent" => "byUwUr",
-      "desc" => "Syntax-highlighted code.",
+      "desc" => "Highlighted code with line numbers.",
       "year" => "2026",
       "image" => "/img/work/code.jpg",
       "class" => "web",
