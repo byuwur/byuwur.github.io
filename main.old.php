@@ -148,14 +148,8 @@ require_once "{$TO_HOME}/_common.php";
     </section>
   </div>
 </div>
-<!-- BODY -->
 <script>
-  "use strict";
-  $(() => {
-    byCommon.init();
-    if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");
-    if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/favicon.png" ?>");
-  });
+  $("#page-icon, #shortcut-icon").attr("href", bySPA.buildRequestURL("/img/favicon.png"));
 </script>
 <?php
 while (ob_get_level() > 0)

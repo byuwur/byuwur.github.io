@@ -9,10 +9,5 @@ require "{$TO_HOME}/v0.mnm/lang/{$mnmLanguage}.php";
 <link rel="stylesheet" href="<?= "{$HOME_PATH}/css/v0.css" ?>" />
 <script src="<?= "{$HOME_PATH}/js/v0.js" ?>" defer></script>
 <script>
-  "use strict";
-  $(() => {
-    byCommon.init();
-    if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/v0/favicon.png" ?>");
-    if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/v0/favicon.png" ?>");
-  });
+  $("#page-icon, #shortcut-icon").attr("href", bySPA.buildRequestURL("/img/v0/favicon.png"));
 </script>

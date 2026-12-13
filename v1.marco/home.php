@@ -159,12 +159,7 @@ if (!$LANG && file_exists("{$TO_HOME}/v1.marco/lang.en.php"))
 </div>
 <!-- BODY -->
 <script>
-  "use strict";
-  $(() => {
-    byCommon.init();
-    if ($("#page-icon").length) $("#page-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/marco-favicon.png" ?>");
-    if ($("#shortcut-icon").length) $("#shortcut-icon").attr("href", "<?= "{$HOME_PATH}/img/v1/marco-favicon.png" ?>");
-  });
+  $("#page-icon, #shortcut-icon").attr("href", bySPA.buildRequestURL("/img/v1/marco-favicon.png"));
 </script>
 <?php
 while (ob_get_level() > 0)
