@@ -39,9 +39,9 @@ A cookie is stored by the browser and can accompany requests to a matching domai
 
 Before you choose, we count visits and selected actions. **Close** dismisses the banner and leaves the current choice in place. **Accept** also enables browser analytics. **Reject** stops browser analytics and action counts. Basic page views continue. Open **Privacy settings** on either policy page to change or withdraw your choice.
 
-The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site’s GA cookies. Other open tabs recheck before measuring and when they regain focus.
+The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site's GA cookies. Other open tabs recheck before measuring and when they regain focus.
 
-You can remove cookies and local storage through your browser’s site-data settings. Removing the choice makes the banner appear again. Separate browsers and devices have their own choices.
+You can remove cookies and local storage through your browser's site-data settings. Removing the choice makes the banner appear again. Separate browsers and devices have their own choices.
 
 ## Basic usage counts
 
@@ -49,7 +49,7 @@ You can remove cookies and local storage through your browser’s site-data sett
 
 Repeated actions by the same person each count once. Accepting analytics keeps this count running and enables the browser measurement below. If you reject analytics, the basic counter records only page views. Action counts and optional browser analytics stop.
 
-GA4 reports use fixed labels for the project (`project`), page type (`surface`), tool or link (`resource`), and operation (`action`). Consented settings events can also name the setting that changed (`field_id`). Its value is excluded. The basic counter uses `usage_country` for the hosting provider’s country code or `unknown`.
+GA4 reports use fixed labels for the project (`project`), page type (`surface`), tool or link (`resource`), and operation (`action`). Consented settings events can also name the setting that changed (`field_id`). Its value is excluded. The basic counter uses `usage_country` for the hosting provider's country code or `unknown`.
 
 ## Optional Google Analytics
 

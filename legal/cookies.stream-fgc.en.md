@@ -39,9 +39,9 @@ A cookie is stored by the browser and can accompany requests to a matching domai
 
 Before you choose, we count visits and selected actions. **Close** dismisses the banner and leaves the current choice in place. **Accept** also enables browser analytics. **Reject** stops browser analytics and action counts. Basic page views continue. Open **Privacy settings** on either policy page to change or withdraw your choice.
 
-The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site’s GA cookies. Other open tabs recheck before measuring and when they regain focus.
+The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site's GA cookies. Other open tabs recheck before measuring and when they regain focus.
 
-You can remove cookies and local storage through your browser’s site-data settings. Removing the choice makes the banner appear again. Separate browsers and devices have their own choices.
+You can remove cookies and local storage through your browser's site-data settings. Removing the choice makes the banner appear again. Separate browsers and devices have their own choices.
 
 ## Basic usage counts
 

@@ -98,7 +98,7 @@ $routes = [
       default => "Andrés Trujillo [Mateus] @byUwUr = Creo cosas útiles [v1]",
     },
     "description" => match ($APP_LANG) {
-      "en" => "The previous edition of Andrés Trujillo Mateus’s portfolio, featuring his projects and experience.",
+      "en" => "The previous edition of Andrés Trujillo Mateus's portfolio, featuring his projects and experience.",
       "ja" => "アンドレス・トルヒーヨ・マテウスの旧ポートフォリオ。プロジェクトや職務経歴を紹介します。",
       default => "Versión anterior del portafolio de Andrés Trujillo Mateus, con sus proyectos y experiencia.",
     },
@@ -113,7 +113,7 @@ $routes = [
   ]],
   "/{$ROUTE_V1}/{$ROUTE_EN}" => ["URI" => "/main.old.php", "GET" => ["lang" => "en"], ...$V1_COMPONENTS, "METADATA" => [
     "title" => "Andrés Trujillo [Mateus] @byUwUr = I create useful things [v1]",
-    "description" => "The previous edition of Andrés Trujillo Mateus’s portfolio, featuring his projects and experience.",
+    "description" => "The previous edition of Andrés Trujillo Mateus's portfolio, featuring his projects and experience.",
     "og:locale" => "en_US",
     "canonical" => "https://byuwur.co/v1/en",
   ]],

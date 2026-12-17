@@ -26,7 +26,7 @@ Generated overlay URLs can contain settings readable by anyone with the link and
 
 Keep private names, tokens and media URLs out of overlay links you share. Clearing saved configurator settings removes that browser copy. Links already pasted into OBS or sent to another person remain usable with their embedded settings.
 
-The web host receives browser requests and network addresses to deliver the site. I can’t view visitor access logs in the hosting dashboard, and I don’t know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
+The web host receives browser requests and network addresses to deliver the site. I can't view visitor access logs in the hosting dashboard, and I don't know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
 
 ## Basic usage counts
 
@@ -34,7 +34,7 @@ The web host receives browser requests and network addresses to deliver the site
 
 Repeated actions by the same person each count once. Accepting analytics keeps this count running and enables the browser measurement below. If you reject analytics, the basic counter records only page views. Action counts and optional browser analytics stop.
 
-GA4 reports use fixed labels for the project (`project`), page type (`surface`), tool or link (`resource`), and operation (`action`). Consented settings events can also name the setting that changed (`field_id`). Its value is excluded. The basic counter uses `usage_country` for the hosting provider’s country code or `unknown`.
+GA4 reports use fixed labels for the project (`project`), page type (`surface`), tool or link (`resource`), and operation (`action`). Consented settings events can also name the setting that changed (`field_id`). Its value is excluded. The basic counter uses `usage_country` for the hosting provider's country code or `unknown`.
 
 ## Optional Google Analytics
 
@@ -50,7 +50,7 @@ You can change your choice in Privacy settings on either policy page.
 
 Before you choose, we count visits and selected actions. **Close** dismisses the banner and leaves the current choice in place. **Accept** also enables browser analytics. **Reject** stops browser analytics and action counts. Basic page views continue. Open **Privacy settings** on either policy page to change or withdraw your choice.
 
-The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site’s GA cookies. Other open tabs recheck before measuring and when they regain focus.
+The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site's GA cookies. Other open tabs recheck before measuring and when they regain focus.
 
 ## Cookies and browser storage
 

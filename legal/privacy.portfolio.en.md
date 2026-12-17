@@ -25,7 +25,7 @@ The portfolio presents projects, a résumé and contact links. Opening a résum�
 
 If you email the operator or book a meeting, the recipient receives the contact details and message or booking information you supply. These details serve to answer the request or arrange the meeting. Calendly handles its widget and its own cookies.
 
-The web host receives browser requests and network addresses to deliver the site. I can’t view visitor access logs in the hosting dashboard, and I don’t know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
+The web host receives browser requests and network addresses to deliver the site. I can't view visitor access logs in the hosting dashboard, and I don't know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
 
 ## Basic usage counts
 
@@ -49,7 +49,7 @@ You can change your choice in Privacy settings on either policy page.
 
 Before you choose, we count visits and selected actions. **Close** dismisses the banner and leaves the current choice in place. **Accept** also enables browser analytics. **Reject** stops browser analytics and action counts. Basic page views continue. Open **Privacy settings** on either policy page to change or withdraw your choice.
 
-The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site’s GA cookies. Other open tabs recheck before measuring and when they regain focus.
+The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site's GA cookies. Other open tabs recheck before measuring and when they regain focus.
 
 ## Cookies and browser storage
 

@@ -24,7 +24,7 @@ The website links to GitHub. The desktop app, player records, tournament imports
 
 The desktop controller keeps player names, artwork and tournament JSON on the computer running it. OBS reads the tournament data from the configured location. Importing from start.gg contacts its API with your configured key and copies selected event and entrant data locally. Backups, exported files and overlays are controlled by the tournament organizer. GitHub receives connection information when you open the repository or download a release.
 
-The web host receives browser requests and network addresses to deliver the site. I can’t view visitor access logs in the hosting dashboard, and I don’t know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
+The web host receives browser requests and network addresses to deliver the site. I can't view visitor access logs in the hosting dashboard, and I don't know how long the host keeps them. The policy pages include their text and privacy controls in the page itself.
 
 ## Basic usage counts
 
@@ -48,7 +48,7 @@ You can change your choice in Privacy settings on either policy page.
 
 Before you choose, we count visits and selected actions. **Close** dismisses the banner and leaves the current choice in place. **Accept** also enables browser analytics. **Reject** stops browser analytics and action counts. Basic page views continue. Open **Privacy settings** on either policy page to change or withdraw your choice.
 
-The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site’s GA cookies. Other open tabs recheck before measuring and when they regain focus.
+The 180-day choice applies across the portfolio, hosted viewer/editor playgrounds and the stream.HTML and stream.FGC websites on byuwur.co subdomains. Withdrawal clears the site's GA cookies. Other open tabs recheck before measuring and when they regain focus.
 
 ## Cookies and browser storage
 
