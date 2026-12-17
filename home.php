@@ -85,8 +85,7 @@ require_once "{$TO_HOME}/_common.php";
   <script src="<?= "{$HOME_PATH}/spa.php/js/typed.min.js" ?>" defer></script>
   <!--script src="<?= "{$HOME_PATH}/spa.php/js/particles-ui.min.js" ?>" defer></script-->
   <script src="<?= "{$HOME_PATH}/spa.php/_functions.js" ?>" defer></script>
-  <script src="<?= "{$HOME_PATH}/spa.php/_common.js" ?>" defer></script>
-  <script src="<?= "{$HOME_PATH}/spa.php/_privacy.js" ?>" referrerpolicy="no-referrer" defer></script>
+  <script src="<?= "{$HOME_PATH}/spa.php/_common.js" ?>" referrerpolicy="no-referrer" defer></script>
   <script src="<?= "{$HOME_PATH}/spa.php/_spa.js" ?>" defer></script>
   <!--script src="https://www.google.com/recaptcha/api.js" defer></script-->
   <!-- Add your overrides below -->
@@ -153,86 +152,26 @@ require_once "{$TO_HOME}/_common.php";
     <div class="load-text"><?= $LANG["loader.loading"] // Trusted layout HTML from the bundled language files. 
                             ?></div>
   </div>
-  <div id="bywr-accessibility" class="uncolor-links">
-    <a href="javascript:byCommon.accessibilityToggle();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.open_panel"]) ?>"
-      title="<?= escape_html($LANG["accessibility.open_panel"]) ?>" aria-label="<?= escape_html($LANG["accessibility.open_panel"]) ?>">
-      <i class="fas fa-universal-access"></i>
-    </a>
-    <div id="bywr-accessibility-buttons" class="hide">
-      <a href="javascript:byCommon.accessibilityText('plus');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.increase_text"]) ?>"
-        title="<?= escape_html($LANG["accessibility.increase_text"]) ?>" aria-label="<?= escape_html($LANG["accessibility.increase_text"]) ?>">
-        <i class="fas fa-magnifying-glass-plus"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityText();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.reset_text"]) ?>"
-        title="<?= escape_html($LANG["accessibility.reset_text"]) ?>" aria-label="<?= escape_html($LANG["accessibility.reset_text"]) ?>">
-        <i class="fas fa-magnifying-glass"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityText('minus');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.decrease_text"]) ?>"
-        title="<?= escape_html($LANG["accessibility.decrease_text"]) ?>" aria-label="<?= escape_html($LANG["accessibility.decrease_text"]) ?>">
-        <i class="fas fa-magnifying-glass-minus"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityMotion();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.toggle_motion"]) ?>"
-        title="<?= escape_html($LANG["accessibility.toggle_motion"]) ?>" aria-label="<?= escape_html($LANG["accessibility.toggle_motion"]) ?>">
-        <i class="fas fa-wind"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityDyslexia();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.dyslexia"]) ?>"
-        title="<?= escape_html($LANG["accessibility.dyslexia"]) ?>" aria-label="<?= escape_html($LANG["accessibility.dyslexia"]) ?>">
-        <i class="fas fa-font"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityWordSpacing();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.word_spacing"]) ?>"
-        title="<?= escape_html($LANG["accessibility.word_spacing"]) ?>" aria-label="<?= escape_html($LANG["accessibility.word_spacing"]) ?>">
-        <i class="fas fa-text-width"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighlightLinks();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.highlight_links"]) ?>"
-        title="<?= escape_html($LANG["accessibility.highlight_links"]) ?>" aria-label="<?= escape_html($LANG["accessibility.highlight_links"]) ?>">
-        <i class="fas fa-link"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast();" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.high_contrast"]) ?>"
-        title="<?= escape_html($LANG["accessibility.high_contrast"]) ?>" aria-label="<?= escape_html($LANG["accessibility.high_contrast"]) ?>">
-        <i class="fas fa-circle-half-stroke"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast('invertchropia');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.invert_colors"]) ?>"
-        title="<?= escape_html($LANG["accessibility.invert_colors"]) ?>" aria-label="<?= escape_html($LANG["accessibility.invert_colors"]) ?>">
-        <i class="fas fa-droplet"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast('monochropia');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.grayscale"]) ?>"
-        title="<?= escape_html($LANG["accessibility.grayscale"]) ?>" aria-label="<?= escape_html($LANG["accessibility.grayscale"]) ?>">
-        <i class="fas fa-droplet-slash"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast('protanopia');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.protanopia"]) ?>"
-        title="<?= escape_html($LANG["accessibility.protanopia"]) ?>" aria-label="<?= escape_html($LANG["accessibility.protanopia"]) ?>">
-        <i class="fas fa-eye"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast('deuteranopia');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.deuteranopia"]) ?>"
-        title="<?= escape_html($LANG["accessibility.deuteranopia"]) ?>" aria-label="<?= escape_html($LANG["accessibility.deuteranopia"]) ?>">
-        <i class="fas fa-eye-slash"></i>
-      </a>
-      <a href="javascript:byCommon.accessibilityHighContrast('tritanopia');" role="button" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["accessibility.tritanopia"]) ?>"
-        title="<?= escape_html($LANG["accessibility.tritanopia"]) ?>" aria-label="<?= escape_html($LANG["accessibility.tritanopia"]) ?>">
-        <i class="fas fa-eye-low-vision"></i>
-      </a>
-    </div>
-  </div>
+  <div id="bywr-accessibility"></div>
   <script data-root="<?= "{$HOME_PATH}/" ?>">
     /* Optional analytics for this project's public website. */
     (() => {
       "use strict";
       // ===== WEBSITE AND ELIGIBLE ROUTES =====
-      const project = "portfolio";
-      const site = "byUwUr";
-      const hosts = ["byuwur.co", "www.byuwur.co"];
-      const measurement = "G-YBLWBPK758";
-      const preference = "byuwur_analytics";
-      const lifetime = 180 * 86400;
-      const disable = "ga-disable-" + measurement;
-      const production = location.protocol === "https:" && hosts.includes(location.host);
+      const PROJECT = "portfolio";
+      const SITE = "byUwUr";
+      const HOSTS = ["byuwur.co", "www.byuwur.co"];
+      const MEASUREMENT = "G-YBLWBPK758";
+      const PREFERENCE = "byuwur_analytics";
+      const LIFETIME = 180 * 86400;
+      const DISABLE_KEY = "ga-disable-" + MEASUREMENT;
+      const production = location.protocol === "https:" && HOSTS.includes(location.host);
       const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
         location.protocol === "file:";
       if (window.top !== window || window.bySiteAnalytics) return;
       const siteRoot = new URL(document.currentScript.dataset.root, location.href);
-      const requestedSettings = ["#privacy-controls", "#cookie-controls"].includes(location.hash);
 
-      const actions = [
+      const ACTIONS = [
         "configuration_changed",
         "resource_selected",
         "resource_loaded",
@@ -240,7 +179,7 @@ require_once "{$TO_HOME}/_common.php";
         "resource_exported",
         "resource_copied"
       ];
-      const routes = [
+      const ROUTES = [
         "/",
         "/es",
         "/en",
@@ -271,8 +210,9 @@ require_once "{$TO_HOME}/_common.php";
       ];
 
       function route(url) {
-        const path = url.pathname.replace(/\/index\.html$/, "/").replace(/\/$/, "") || "/";
-        if (routes.includes(path)) return {
+        const pathname = url.pathname.endsWith("/index.html") ? url.pathname.slice(0, -"index.html".length) : url.pathname;
+        const path = (pathname.endsWith("/") ? pathname.slice(0, -1) : pathname) || "/";
+        if (ROUTES.includes(path)) return {
           path,
           surface: "landing",
           resource: "portfolio"
@@ -281,39 +221,38 @@ require_once "{$TO_HOME}/_common.php";
 
       // ===== CONSENT AND REFERRERS =====
       function choice() {
-        const values = document.cookie.split("; ").filter(part => part.startsWith(preference + "="));
+        const values = document.cookie.split("; ").filter(part => part.startsWith(PREFERENCE + "="));
         if (values.length !== 1) return "";
         // Read the saved yes/no choice and ten-digit timestamp from the complete v1 cookie before checking its age.
         const match = /^byuwur_analytics=v1\.(yes|no)\.(\d{10})$/.exec(values[0]);
         const age = Date.now() / 1000 - Number(match?.[2]);
-        return match && age >= 0 && age < lifetime && !(blockedChoice && match[1] === "yes") ? match[1] : "";
+        return match && age >= 0 && age < LIFETIME && !(blockedChoice && match[1] === "yes") ? match[1] : "";
       }
+
+      const PORTFOLIO_PATHS = [
+        "/en", "/es", "/ja", "/v1", "/v1/en", "/v1/es", "/v1/ja",
+        "/privacy", "/privacy/dotview", "/privacy/stream.html", "/privacy/stream.fgc", "/privacy/files.host",
+        "/cookies", "/cookies/dotview", "/cookies/stream.html", "/cookies/stream.fgc", "/cookies/files.host"
+      ];
+      const STREAM_PATHS = [
+        "/main", "/controller", "/keyboard", "/popup", "/clock", "/timer", "/webcam", "/ticker", "/watermark",
+        "/lower-thirds", "/qr", "/reminder", "/badge", "/credits", "/schedule", "/sponsors", "/info", "/effects",
+        "/hud", "/timeline", "/randomizer", "/quotes", "/shortcuts", "/chat", "/counter", "/now-playing"
+      ];
 
       function safeReferrer(value) {
         try {
           const url = new URL(value);
           if (!["https:", "http:"].includes(url.protocol)) return "";
-          if (hosts.includes(url.host)) {
+          if (HOSTS.includes(url.host)) {
             const page = route(url, true);
             if (page) return url.origin + page.path;
           }
           // A browser may supply a same-operator route. Retain only published path names.
-          const path = url.pathname.replace(/\/$/, "") || "/";
-          if (
-            ["byuwur.co", "www.byuwur.co"].includes(url.host) &&
-            /^\/(?:en|es|ja|(?:privacy|cookies)(?:\/(?:dotview|stream\.html|stream\.fgc|files\.host))?|v1(?:\/(?:en|es|ja))?)$/.test(
-              path
-            )
-          )
-            return url.origin + path;
+          const path = url.pathname.endsWith("/") ? url.pathname.slice(0, -1) || "/" : url.pathname;
+          if (["byuwur.co", "www.byuwur.co"].includes(url.host) && PORTFOLIO_PATHS.includes(path)) return url.origin + path;
           if (url.host === "spa.byuwur.co") return "";
-          if (
-            url.host === "stream.byuwur.co" &&
-            /^\/(?:main|controller|keyboard|popup|clock|timer|webcam|ticker|watermark|lower-thirds|qr|reminder|badge|credits|schedule|sponsors|info|effects|hud|timeline|randomizer|quotes|shortcuts|chat|counter|now-playing)$/.test(
-              path
-            )
-          )
-            return url.origin + path + "/";
+          if (url.host === "stream.byuwur.co" && STREAM_PATHS.includes(path)) return url.origin + path + "/";
           return url.origin + "/";
         } catch {
           return "";
@@ -321,7 +260,7 @@ require_once "{$TO_HOME}/_common.php";
       }
 
       // ===== GOOGLE TAG LIFECYCLE =====
-      const denied = {
+      const DENIED = {
         ad_storage: "denied",
         ad_user_data: "denied",
         ad_personalization: "denied"
@@ -342,20 +281,20 @@ require_once "{$TO_HOME}/_common.php";
       let previous = "",
         referrer = safeReferrer(document.referrer),
         generation = 0;
-      if (production) window[disable] = true;
+      if (production) window[DISABLE_KEY] = true;
 
       function stop(clear) {
-        if (!window[disable]) generation++;
-        window[disable] = true;
+        if (!window[DISABLE_KEY]) generation++;
+        window[DISABLE_KEY] = true;
         clearTimeout(expiryTimer);
         if (frameReady) {
-          frame.contentWindow[disable] = true;
+          frame.contentWindow[DISABLE_KEY] = true;
           const block = frame.contentDocument.createElement("meta");
           block.httpEquiv = "Content-Security-Policy";
           block.content = "default-src 'none'";
           frame.contentDocument.head.append(block);
           tag("consent", "update", {
-            ...denied,
+            ...DENIED,
             analytics_storage: "denied"
           });
         }
@@ -365,7 +304,7 @@ require_once "{$TO_HOME}/_common.php";
         pending.length = 0;
         configured = false;
         previous = "";
-        if (clear && /(?:^|; )_ga(?:_YBLWBPK758)?=/.test(document.cookie)) {
+        if (clear && document.cookie.split("; ").some((cookie) => cookie.startsWith("_ga=") || cookie.startsWith("_ga_YBLWBPK758="))) {
           for (const name of ["_ga", "_ga_YBLWBPK758"]) {
             for (const domain of ["", "; Domain=" + location.hostname, "; Domain=byuwur.co"])
               document.cookie = name + "=; Max-Age=0; Path=/; Secure; SameSite=Lax" + domain;
@@ -407,7 +346,7 @@ require_once "{$TO_HOME}/_common.php";
           stop(saved !== "yes");
           return;
         }
-        window[disable] = false;
+        window[DISABLE_KEY] = false;
         if (!frame) {
           if (!frameTemplate) return;
           frame = document.createElement("iframe");
@@ -445,24 +384,24 @@ require_once "{$TO_HOME}/_common.php";
             script.onerror = () => {
               if (frame === owner) stop(false);
             };
-            script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurement;
+            script.src = "https://www.googletagmanager.com/gtag/js?id=" + MEASUREMENT;
             owner.contentDocument.head.append(script);
           };
           owner.srcdoc = /* HTML */ `<!doctype html>`;
           document.body.append(owner);
         }
-        if (frameReady) frame.contentWindow[disable] = false;
+        if (frameReady) frame.contentWindow[DISABLE_KEY] = false;
         const locationID = location.origin + page.path;
         if (configured && previous === locationID) {
           scheduleExpiry();
           return;
         }
         const context = {
-          project,
+          project: PROJECT,
           surface: page.surface,
           resource: page.resource,
           page_location: locationID,
-          page_title: site + " · " + page.surface,
+          page_title: SITE + " · " + page.surface,
           page_referrer: previous || referrer
         };
         tag("set", {
@@ -473,12 +412,12 @@ require_once "{$TO_HOME}/_common.php";
         });
         if (!configured) {
           tag("consent", "default", {
-            ...denied,
+            ...DENIED,
             analytics_storage: "granted"
           });
           tag("js", new Date());
         }
-        tag("config", measurement, {
+        tag("config", MEASUREMENT, {
           ...context,
           send_page_view: false,
           cookie_domain: "byuwur.co",
@@ -489,7 +428,7 @@ require_once "{$TO_HOME}/_common.php";
         configured = true;
         tag("event", "page_view", {
           ...context,
-          send_to: measurement
+          send_to: MEASUREMENT
         });
         previous = locationID;
         scheduleExpiry();
@@ -503,7 +442,7 @@ require_once "{$TO_HOME}/_common.php";
         );
         expiryTimer = setTimeout(
           sync,
-          Math.min(86400000, Math.max(100, (savedAt + lifetime) * 1000 - Date.now()))
+          Math.min(86400000, Math.max(100, (savedAt + LIFETIME) * 1000 - Date.now()))
         );
       }
 
@@ -511,11 +450,11 @@ require_once "{$TO_HOME}/_common.php";
       function begin(action, field) {
         if (!production || !page || !controls || blockedChoice || choice() === "no") return;
         if (
-          !actions.includes(action) ||
+          !ACTIONS.includes(action) ||
           (field && (action !== "configuration_changed" || !validField(field)))
         )
           return;
-        const detailed = choice() === "yes" && !window[disable];
+        const detailed = choice() === "yes" && !window[DISABLE_KEY];
         const start = generation;
         const current = page.path;
         return () => {
@@ -526,10 +465,10 @@ require_once "{$TO_HOME}/_common.php";
             if (frame) sync();
             return;
           }
-          if (start !== generation || page?.path !== current || !configured || window[disable]) return;
+          if (start !== generation || page?.path !== current || !configured || window[DISABLE_KEY]) return;
           tag("event", "tool_used", {
-            send_to: measurement,
-            project,
+            send_to: MEASUREMENT,
+            project: PROJECT,
             surface: page.surface,
             resource: page.resource,
             action,
@@ -556,15 +495,15 @@ require_once "{$TO_HOME}/_common.php";
         blockedChoice = value === "no";
         if (blockedChoice) stop(true);
         document.cookie =
-          preference +
+          PREFERENCE +
           "=v1." +
           value +
           "." +
           Math.floor(Date.now() / 1000) +
           "; Max-Age=" +
-          lifetime +
+          LIFETIME +
           "; Domain=byuwur.co; Path=/; Secure; SameSite=Lax";
-        if (value === "no" && document.cookie.includes(preference + "=v1.no.")) blockedChoice = false;
+        if (value === "no" && document.cookie.includes(PREFERENCE + "=v1.no.")) blockedChoice = false;
         sync();
       }
 
@@ -573,19 +512,19 @@ require_once "{$TO_HOME}/_common.php";
           sync();
           return;
         }
-        if (!window.byCommon?.initPrivacyControls) return;
+        if (!window.byPrivacy?.initialized) return;
         if (!controls) {
-          controls = byCommon.initPrivacyControls({
+          controls = byPrivacy.init({
             policyURL: new URL("privacy", siteRoot).href,
             cookiesURL: new URL("cookies", siteRoot).href,
-            message: ({
+            message: {
+              en: "We count page views and selected actions by project and, when available, country, without browser identifiers. Accept adds Google Analytics cookies across the listed sites. Reject keeps only the basic page-view count.",
               es: "Contamos visitas y algunas acciones por proyecto y, si está disponible, por país, sin identificadores del navegador. Aceptar activa las cookies de Google Analytics en los sitios indicados. Si rechazas la analítica, solo contamos las visitas.",
               ja: "ブラウザー識別子を使わずに、プロジェクト別にページ表示と一部の操作を数え、国が分かる場合は国別にも集計します。許可すると対象サイトで Google アナリティクスの Cookie も使用します。拒否した場合はページの表示回数だけを集計します。"
-            })[document.documentElement.lang] || "We count page views and selected actions by project and, when available, country, without browser identifiers. Accept adds Google Analytics cookies across the listed sites. Reject keeps only the basic page-view count.",
+            },
             dismissalDomain: production ? "byuwur.co" : undefined,
             onChoice: production ? saveChoice : undefined
           });
-          if (requestedSettings) controls.open();
         }
         sync();
         const panel = $("#privacy-controls");
@@ -598,9 +537,11 @@ require_once "{$TO_HOME}/_common.php";
       }
       // ===== NAVIGATION AND LINK CLICKS =====
       function navigate(event) {
+        const lang = event.detail.get?.lang;
+        if (["es", "en", "ja"].includes(lang)) document.documentElement.lang = lang;
         const url = new URL(location.href);
         if (!production) {
-          const base = siteRoot.pathname.replace(/\/$/, "");
+          const base = siteRoot.pathname.slice(0, -1);
           if (url.pathname === base || url.pathname.startsWith(base + "/"))
             url.pathname = url.pathname.slice(base.length) || "/";
         }
@@ -611,7 +552,7 @@ require_once "{$TO_HOME}/_common.php";
         mountControls();
       }
 
-      const links = new Map([
+      const LINKS = new Map([
         ["https://byuwur.co/", ["open_project", "project_portfolio"]],
         ["https://stream.byuwur.co/", ["open_project", "project_stream_html"]],
         ["https://fgc.byuwur.co/", ["open_project", "project_stream_fgc"]],
@@ -655,7 +596,7 @@ require_once "{$TO_HOME}/_common.php";
         if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1) || !page) return;
         const link = event.target.closest?.("a[href]");
         if (!link || link.closest("[contenteditable], [data-legal-document], #editor, #preview-panel")) return;
-        const target = links.get(link.href) || (link.origin === location.origin && links.get(link.pathname));
+        const target = LINKS.get(link.href) || (link.origin === location.origin && LINKS.get(link.pathname));
         if (!target) return;
         countUsage(target[0], target[1]);
         if (choice() !== "yes") {
@@ -664,8 +605,8 @@ require_once "{$TO_HOME}/_common.php";
         }
         if (configured)
           tag("event", "resource_clicked", {
-            send_to: measurement,
-            project,
+            send_to: MEASUREMENT,
+            project: PROJECT,
             surface: page.surface,
             action: target[0],
             resource: target[1]
@@ -678,8 +619,8 @@ require_once "{$TO_HOME}/_common.php";
         page = null;
         inlineSettings = null;
         controls?.update(false);
-        if (production) window[disable] = true;
-        if (frameReady) frame.contentWindow[disable] = true;
+        if (production) window[DISABLE_KEY] = true;
+        if (frameReady) frame.contentWindow[DISABLE_KEY] = true;
         generation++;
       });
       document.addEventListener("bySPA:load", navigate);
@@ -694,7 +635,7 @@ require_once "{$TO_HOME}/_common.php";
         if (!document.hidden) sync();
       });
       window.cookieStore?.addEventListener("change", event => {
-        if ([...event.changed, ...event.deleted].some(cookie => cookie.name === preference)) sync();
+        if ([...event.changed, ...event.deleted].some(cookie => cookie.name === PREFERENCE)) sync();
       });
     })();
   </script>

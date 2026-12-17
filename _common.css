@@ -10,5 +10,5 @@
   --secondary-color: #000;
 }
 #bywr-accessibility {
-  top: 25vh;
+  --accessibility-top: 25vh;
 }

@@ -34,11 +34,7 @@ $LANG = [
   "nav.experience" => "Experience",
   "nav.education" => "Education",
   // ===== SIDEBAR =====
-  "sidebar.toggle" => "Toggle sidebar menu",
-  "sidebar.menu" => "menu",
-  "sidebar.logo_alt" => "[Mateus] byUwUr logo",
   // ===== LANGUAGE AND THEME CONTROLS =====
-  "language.selector" => "Languages:",
   "theme.selector" => "Themes:",
   "theme.light" => "Light",
   "theme.dark" => "Dark",
@@ -982,19 +978,4 @@ $LANG = [
   "social.linkedin" => "Open LinkedIn profile",
   "social.github" => "Open GitHub profile",
   "social.youtube" => "Open YouTube channel",
-  // ===== ACCESSIBILITY =====
-  "accessibility.open_panel" => "Open accessibility tools",
-  "accessibility.increase_text" => "Increase text size",
-  "accessibility.reset_text" => "Reset text size",
-  "accessibility.decrease_text" => "Decrease text size",
-  "accessibility.toggle_motion" => "Toggle animations",
-  "accessibility.dyslexia" => "Use dyslexia-friendly font",
-  "accessibility.word_spacing" => "Increase word spacing",
-  "accessibility.highlight_links" => "Highlight links",
-  "accessibility.high_contrast" => "Toggle high contrast",
-  "accessibility.invert_colors" => "Invert colors",
-  "accessibility.grayscale" => "Use grayscale filter",
-  "accessibility.protanopia" => "Use protanopia filter",
-  "accessibility.deuteranopia" => "Use deuteranopia filter",
-  "accessibility.tritanopia" => "Use tritanopia filter",
 ];

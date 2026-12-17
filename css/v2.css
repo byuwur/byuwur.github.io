@@ -5,6 +5,14 @@
  * Copyright (c) 2026 Andrés Trujillo [Mateus] byUwUr
  */
 
+:root {
+  --page-bg: var(--light-color);
+}
+:root:has(.app-container[data-bs-theme="dark"]) {
+  --primary-color: #e44;
+  --page-bg: #000;
+  --page-color: var(--light-color);
+}
 hr {
   display: block;
   margin-left: auto;
@@ -62,7 +70,6 @@ section {
 }
 .social-icons a:hover {
   background-color: #900;
-  color: #eee !important;
 }
 .app-container {
   overflow-y: hidden;
@@ -130,9 +137,12 @@ section {
   padding: 0.25rem 0.5rem;
   display: inline-block;
 }
+.social-icons a:hover,
+.project-description a:hover {
+  color: #eee !important;
+}
 .project-description a:hover {
   background: #a00;
-  color: #eee !important;
   border: 0.0625rem solid #fff;
 }
 /* ===== RESUME ===== */

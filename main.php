@@ -20,12 +20,11 @@ foreach ($LANG["skills.sections"] as $skillSection)
     $typedSkills[] = render_skill_icon($skill) . " " . escape_html($skill["text"]);
 ?>
 <link rel="stylesheet" href="<?= "{$HOME_PATH}/css/v2.css" ?>" />
-<link id="themesheet" rel="stylesheet" href="<?= "{$HOME_PATH}/css/v2.{$APP_THEME}.css" ?>" />
 <script src="<?= "{$HOME_PATH}/js/v2.js" ?>" defer></script>
 <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <!-- BODY -->
-<div class="app-container" data-bs-theme="<?= $APP_THEME ?>">
-  <div class="social-icons light-links">
+<div class="app-container" data-theme-surface data-bs-theme="<?= $APP_THEME ?>">
+  <div class="social-icons light-links bg-links">
     <a href="<?= escape_html($LANG["social.linkedin.url"]) ?>" target="_blank" title="<?= escape_html($LANG["social.linkedin"]) ?>" data-bs-toggle="tooltip" data-bs-title="<?= escape_html($LANG["social.linkedin"]) ?>"
       aria-label="<?= escape_html($LANG["social.linkedin"]) ?>">
       <i class="fab fa-linkedin"></i>
@@ -67,7 +66,7 @@ foreach ($LANG["skills.sections"] as $skillSection)
         <div class="col-md-6 col-xl-4 p-0 text-darker-shadow text-white <?= escape_html($portfolio["class"]) ?>">
           <div class="project has-background-cover p-3" style="background-image: url(<?= escape_html("{$HOME_PATH}/{$portfolio["image"]}") ?>);">
             <h3 class="project-title"><?= escape_html($portfolio["title"]) ?></h3>
-            <div class="project-description p-3">
+            <div class="project-description p-3 bg-links">
               <div class="flex-grow-1 d-flex flex-column">
                 <h3><?= escape_html($portfolio["title"]) ?></h3>
                 <i><small><?= escape_html($portfolio["ent"]) ?> (<?= escape_html($portfolio["year"]) ?>)</small></i>
@@ -191,7 +190,7 @@ foreach ($LANG["skills.sections"] as $skillSection)
         </div>
       </div>
       <!-- div id="twitch" class="col-12"></div -->
-      <div class="col-12 mt-3 calendly-inline-widget" data-url="https://calendly.com/atrujillomateus/30min?embed_domain=byuwur.co" style="height:50rem;"></div>
+      <div class="col-12 mt-3 calendly-inline-widget" data-url="https://calendly.com/atrujillomateus/30min?embed_domain=byuwur.co" style="height:50rem;color-scheme:light;"></div>
     </div>
   </section>
 </div>

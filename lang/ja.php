@@ -34,11 +34,7 @@ $LANG = [
   "nav.experience" => "経歴",
   "nav.education" => "学歴",
   // ===== サイドバー =====
-  "sidebar.toggle" => "サイドバーメニューを切り替え",
-  "sidebar.menu" => "menu",
-  "sidebar.logo_alt" => "[Mateus] byUwUr ロゴ",
   // ===== 言語とテーマの操作 =====
-  "language.selector" => "言語:",
   "theme.selector" => "テーマ:",
   "theme.light" => "ライト",
   "theme.dark" => "ダーク",
@@ -982,19 +978,4 @@ $LANG = [
   "social.linkedin" => "LinkedIn プロフィールを開く",
   "social.github" => "GitHub プロフィールを開く",
   "social.youtube" => "YouTube チャンネルを開く",
-  // ===== アクセシビリティ =====
-  "accessibility.open_panel" => "アクセシビリティツールを開く",
-  "accessibility.increase_text" => "文字サイズを大きくする",
-  "accessibility.reset_text" => "文字サイズをリセット",
-  "accessibility.decrease_text" => "文字サイズを小さくする",
-  "accessibility.toggle_motion" => "アニメーションを切り替え",
-  "accessibility.dyslexia" => "読みやすいフォントを使用",
-  "accessibility.word_spacing" => "単語間隔を広げる",
-  "accessibility.highlight_links" => "リンクを強調表示",
-  "accessibility.high_contrast" => "高コントラストを切り替え",
-  "accessibility.invert_colors" => "色を反転",
-  "accessibility.grayscale" => "グレースケールフィルターを使用",
-  "accessibility.protanopia" => "1型色覚フィルターを使用",
-  "accessibility.deuteranopia" => "2型色覚フィルターを使用",
-  "accessibility.tritanopia" => "3型色覚フィルターを使用",
 ];
